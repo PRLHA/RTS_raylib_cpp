@@ -1,0 +1,53 @@
+\hypertarget{classrmn_1_1Navigation__manager}{}\doxysection{rmn\+::Navigation\+\_\+manager Class Reference}
+\label{classrmn_1_1Navigation__manager}\index{rmn::Navigation\_manager@{rmn::Navigation\_manager}}
+
+
+wraper klasy \mbox{\hyperlink{classrmn_1_1AStar}{AStar}}  
+
+
+
+
+{\ttfamily \#include $<$Navigation\+\_\+manager.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_ac2d43347cca31533e33ff5c4d4e19392}\label{classrmn_1_1Navigation__manager_ac2d43347cca31533e33ff5c4d4e19392}} 
+int $\ast$$\ast$ {\bfseries get\+\_\+map} (int \&\+\_\+w, int \&\+\_\+k)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_a9644dee5ab053f233f4d9bf17cf62ca5}\label{classrmn_1_1Navigation__manager_a9644dee5ab053f233f4d9bf17cf62ca5}} 
+void {\bfseries set\+\_\+up\+\_\+navigation} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_a4326285c480c9d9504545d596e033fe8}\label{classrmn_1_1Navigation__manager_a4326285c480c9d9504545d596e033fe8}} 
+void {\bfseries load\+\_\+file} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_a034826ef43edbddad054e30e8cd18693}\label{classrmn_1_1Navigation__manager_a034826ef43edbddad054e30e8cd18693}} 
+std\+::vector$<$ \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} $>$ {\bfseries get\+\_\+path} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} from, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} to)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg zwraca sciezke od do \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_ab3b512ed9c80c128dabc2eed4f5c733d}\label{classrmn_1_1Navigation__manager_ab3b512ed9c80c128dabc2eed4f5c733d}} 
+std\+::queue$<$ \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} $>$ {\bfseries get\+\_\+closest\+\_\+positions} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} start, int n)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg zwraca n pozycji bliskich start i przejezdnych \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_ad92d8f89b2b8619927d0da1a763b0af9}\label{classrmn_1_1Navigation__manager_ad92d8f89b2b8619927d0da1a763b0af9}} 
+bool {\bfseries get\+\_\+is\+\_\+traversable} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_a2ed6cbec8f34d17f402cdc89f788c690}\label{classrmn_1_1Navigation__manager_a2ed6cbec8f34d17f402cdc89f788c690}} 
+void {\bfseries print\+\_\+map} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_a4349a7a43bfd4ac1c924653eadc1faba}\label{classrmn_1_1Navigation__manager_a4349a7a43bfd4ac1c924653eadc1faba}} 
+static \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\+\_\+manager}} $\ast$ {\bfseries Instance} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Navigation__manager_aa4ed7dc947cc2527e258aa270d8ed554}\label{classrmn_1_1Navigation__manager_aa4ed7dc947cc2527e258aa270d8ed554}} 
+static void {\bfseries Release} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+wraper klasy \mbox{\hyperlink{classrmn_1_1AStar}{AStar}} 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/Navigation\+\_\+manager.\+h\item 
+include/Navigation\+\_\+manager.\+cpp\end{DoxyCompactItemize}

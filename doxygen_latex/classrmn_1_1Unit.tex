@@ -1,0 +1,382 @@
+\hypertarget{classrmn_1_1Unit}{}\doxysection{rmn\+::Unit Class Reference}
+\label{classrmn_1_1Unit}\index{rmn::Unit@{rmn::Unit}}
+
+
+klasa jednostek. Wszystko co jezdzi/chodzi po mapie  
+
+
+
+
+{\ttfamily \#include $<$Unit.\+h$>$}
+
+
+
+Inheritance diagram for rmn\+::Unit\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classrmn_1_1Unit__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for rmn\+::Unit\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=159pt]{classrmn_1_1Unit__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_ab1f113aaa16fd3a9241b1500467b901b}\label{classrmn_1_1Unit_ab1f113aaa16fd3a9241b1500467b901b}} 
+{\bfseries Unit} (\mbox{\hyperlink{classrmn_1_1Unit}{Unit}} const \&other)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_a3c1eceee9783c3196e5db072755bbad3}\label{classrmn_1_1Unit_a3c1eceee9783c3196e5db072755bbad3}} 
+{\bfseries Unit} (\mbox{\hyperlink{classrmn_1_1Unit}{Unit}} \&\&other)=default
+\item 
+\mbox{\hyperlink{classrmn_1_1Unit}{Unit}} $\ast$ \mbox{\hyperlink{classrmn_1_1Unit_a8431fa5c50534c73ad0f372487363e95}{Clone}} () const
+\item 
+int \mbox{\hyperlink{classrmn_1_1Unit_a46d8dd4bda97d09ee0ff55a28b843869}{my\+\_\+type}} ()
+\begin{DoxyCompactList}\small\item\em typ -\/ budynek, czy jednostka \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_ab75dd2c60e9893da64b04b77be1a80c5}{update}} (float delta\+\_\+time)
+\begin{DoxyCompactList}\small\item\em aktualizacja poruszania sie, animacji, strzelania i AI \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrmn_1_1Unit_ac7539d91c13b686fbe0fbde2ba89de63}{recieve\+\_\+damage}} (int damage)
+\begin{DoxyCompactList}\small\item\em otrzymaj uszkodzenia \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_aca25137097219311c211d608a393f9ba}{death}} ()
+\begin{DoxyCompactList}\small\item\em usun ta entity \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_a0e8544c9dc0e41f32bc87f56368ea339}{new\+\_\+orders}} (\mbox{\hyperlink{classrmn_1_1Order}{Order}} $\ast$order)
+\begin{DoxyCompactList}\small\item\em skasuj poprzednie rozkazy i wydaj nowe \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_a89b86a372b26778a416b23c1ec05e1ee}{set\+\_\+position}} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} new\+\_\+position)
+\begin{DoxyCompactList}\small\item\em teleportuj jednostke do \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \mbox{\hyperlink{classrmn_1_1Unit_a73c8da1e8c07ccb194a332cfc0b016ec}{get\+\_\+position}} () const
+\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_a0693acf7c7d6a144abdd219ccc69cd35}{set\+\_\+max\+\_\+hp}} (int \+\_\+max\+\_\+hp)
+\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_aa0082d959a01f921c00739eae9f2aab5}{set\+\_\+hp}} (int \+\_\+hp)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_a088e217982e3be5545b2c4f1caf8d941}\label{classrmn_1_1Unit_a088e217982e3be5545b2c4f1caf8d941}} 
+void {\bfseries set\+\_\+speed} (float \+\_\+speed)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_a1912114a3ec806c9fde88ef255debd4d}\label{classrmn_1_1Unit_a1912114a3ec806c9fde88ef255debd4d}} 
+bool {\bfseries Move\+Along\+Path} (const std\+::vector$<$ \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} $>$ \&path, float delta)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_a16e3b4575475540eec87e0cfd23e9e21}\label{classrmn_1_1Unit_a16e3b4575475540eec87e0cfd23e9e21}} 
+void {\bfseries assign\+Weapon} (\mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}} \&\+\_\+weapon)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_ad3945ac339b9114663647cbb86946026}\label{classrmn_1_1Unit_ad3945ac339b9114663647cbb86946026}} 
+virtual bool {\bfseries fire\+\_\+weapon} (\mbox{\hyperlink{classrmn_1_1Vect2}{rmn\+::\+Vect2}} pos, std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ tgt)
+\item 
+int \mbox{\hyperlink{classrmn_1_1Unit_ab6026fdaa1785e2aac4caec16d0ef100}{get\+\_\+max\+\_\+hp}} ()
+\item 
+int \mbox{\hyperlink{classrmn_1_1Unit_abe4f879bf3cbe02c32e69072ff6c0c93}{get\+\_\+hp}} ()
+\item 
+bool \mbox{\hyperlink{classrmn_1_1Unit_aad20a4b0975f3195535b59e51e6091c8}{get\+\_\+is\+\_\+dead}} ()
+\item 
+std\+::string \mbox{\hyperlink{classrmn_1_1Unit_a93efc49a3c68e3172d920933f2907920}{get\+\_\+my\+\_\+anim}} () const
+\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_a7e1abaf8543e990a3e45c51f38bffb4a}{set\+\_\+my\+\_\+anim}} (std\+::string \+\_\+anim)
+\item 
+std\+::string \mbox{\hyperlink{classrmn_1_1Unit_aaabb5a18b14543d0f0d5e2cdd70ba698}{get\+\_\+tech\+\_\+req}} ()
+\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_a1d712bfba8d83145953b8143f5923578}{set\+\_\+tech\+\_\+req}} (std\+::string \+\_\+tech\+\_\+req)
+\item 
+int \mbox{\hyperlink{classrmn_1_1Unit_a6ac320a631a1d2829450f64a1e8681e8}{get\+\_\+price\+\_\+per}} ()
+\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_a128e8911d2c7d805f861c69befe4fc86}{set\+\_\+price\+\_\+per}} (int \+\_\+price\+\_\+per)
+\item 
+void \mbox{\hyperlink{classrmn_1_1Unit_a2abb7228c0dd06c399f67f948c65e220}{set\+\_\+is\+\_\+selected}} (bool \+\_\+is\+\_\+selected, bool single\+\_\+click\+\_\+select=false)
+\item 
+int \mbox{\hyperlink{classrmn_1_1Unit_abed8aa4de6b618176262d4c0637ac4bb}{get\+\_\+is\+\_\+selected}} ()
+\item 
+float \mbox{\hyperlink{classrmn_1_1Unit_a98881bed096c81051a10e7ad1ee753fe}{get\+\_\+anim\+\_\+time}} ()
+\item 
+int \mbox{\hyperlink{classrmn_1_1Unit_a5856b99c0b3abb9c6346d43fbe9c3ef1}{get\+\_\+anim\+\_\+condition}} ()
+\item 
+\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \mbox{\hyperlink{classrmn_1_1Unit_ac41e8039f196d39fa41c59867ca06747}{get\+\_\+direction}} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_a9c82c3d10fbcc4df3aee10aaa9a1b677}\label{classrmn_1_1Unit_a9c82c3d10fbcc4df3aee10aaa9a1b677}} 
+double {\bfseries rand\+MToN} (double M, double N)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Unit_a2f45688ed122c92f71ca418802bc4e86}\label{classrmn_1_1Unit_a2f45688ed122c92f71ca418802bc4e86}} 
+\mbox{\hyperlink{classrmn_1_1Order}{Order}} {\bfseries get\+\_\+current\+\_\+orders} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+klasa jednostek. Wszystko co jezdzi/chodzi po mapie 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classrmn_1_1Unit_a8431fa5c50534c73ad0f372487363e95}\label{classrmn_1_1Unit_a8431fa5c50534c73ad0f372487363e95}} 
+\index{rmn::Unit@{rmn::Unit}!Clone@{Clone}}
+\index{Clone@{Clone}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{Clone()}{Clone()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classrmn_1_1Unit}{Unit}} $\ast$ Unit\+::\+Clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_aca25137097219311c211d608a393f9ba}\label{classrmn_1_1Unit_aca25137097219311c211d608a393f9ba}} 
+\index{rmn::Unit@{rmn::Unit}!death@{death}}
+\index{death@{death}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{death()}{death()}}
+{\footnotesize\ttfamily void Unit\+::death (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+usun ta entity 
+
+
+
+Reimplemented from \mbox{\hyperlink{classrmn_1_1Entity_adb708c5dd0bb1c084949e9c415955619}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a5856b99c0b3abb9c6346d43fbe9c3ef1}\label{classrmn_1_1Unit_a5856b99c0b3abb9c6346d43fbe9c3ef1}} 
+\index{rmn::Unit@{rmn::Unit}!get\_anim\_condition@{get\_anim\_condition}}
+\index{get\_anim\_condition@{get\_anim\_condition}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_anim\_condition()}{get\_anim\_condition()}}
+{\footnotesize\ttfamily int rmn\+::\+Unit\+::get\+\_\+anim\+\_\+condition (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a98881bed096c81051a10e7ad1ee753fe}\label{classrmn_1_1Unit_a98881bed096c81051a10e7ad1ee753fe}} 
+\index{rmn::Unit@{rmn::Unit}!get\_anim\_time@{get\_anim\_time}}
+\index{get\_anim\_time@{get\_anim\_time}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_anim\_time()}{get\_anim\_time()}}
+{\footnotesize\ttfamily float rmn\+::\+Unit\+::get\+\_\+anim\+\_\+time (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_ac41e8039f196d39fa41c59867ca06747}\label{classrmn_1_1Unit_ac41e8039f196d39fa41c59867ca06747}} 
+\index{rmn::Unit@{rmn::Unit}!get\_direction@{get\_direction}}
+\index{get\_direction@{get\_direction}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_direction()}{get\_direction()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} rmn\+::\+Unit\+::get\+\_\+direction (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_abe4f879bf3cbe02c32e69072ff6c0c93}\label{classrmn_1_1Unit_abe4f879bf3cbe02c32e69072ff6c0c93}} 
+\index{rmn::Unit@{rmn::Unit}!get\_hp@{get\_hp}}
+\index{get\_hp@{get\_hp}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_hp()}{get\_hp()}}
+{\footnotesize\ttfamily int rmn\+::\+Unit\+::get\+\_\+hp (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_aad20a4b0975f3195535b59e51e6091c8}\label{classrmn_1_1Unit_aad20a4b0975f3195535b59e51e6091c8}} 
+\index{rmn::Unit@{rmn::Unit}!get\_is\_dead@{get\_is\_dead}}
+\index{get\_is\_dead@{get\_is\_dead}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_is\_dead()}{get\_is\_dead()}}
+{\footnotesize\ttfamily bool rmn\+::\+Unit\+::get\+\_\+is\+\_\+dead (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_abed8aa4de6b618176262d4c0637ac4bb}\label{classrmn_1_1Unit_abed8aa4de6b618176262d4c0637ac4bb}} 
+\index{rmn::Unit@{rmn::Unit}!get\_is\_selected@{get\_is\_selected}}
+\index{get\_is\_selected@{get\_is\_selected}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_is\_selected()}{get\_is\_selected()}}
+{\footnotesize\ttfamily int rmn\+::\+Unit\+::get\+\_\+is\+\_\+selected (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_ab6026fdaa1785e2aac4caec16d0ef100}\label{classrmn_1_1Unit_ab6026fdaa1785e2aac4caec16d0ef100}} 
+\index{rmn::Unit@{rmn::Unit}!get\_max\_hp@{get\_max\_hp}}
+\index{get\_max\_hp@{get\_max\_hp}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_max\_hp()}{get\_max\_hp()}}
+{\footnotesize\ttfamily int rmn\+::\+Unit\+::get\+\_\+max\+\_\+hp (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a93efc49a3c68e3172d920933f2907920}\label{classrmn_1_1Unit_a93efc49a3c68e3172d920933f2907920}} 
+\index{rmn::Unit@{rmn::Unit}!get\_my\_anim@{get\_my\_anim}}
+\index{get\_my\_anim@{get\_my\_anim}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_my\_anim()}{get\_my\_anim()}}
+{\footnotesize\ttfamily std\+::string rmn\+::\+Unit\+::get\+\_\+my\+\_\+anim (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a73c8da1e8c07ccb194a332cfc0b016ec}\label{classrmn_1_1Unit_a73c8da1e8c07ccb194a332cfc0b016ec}} 
+\index{rmn::Unit@{rmn::Unit}!get\_position@{get\_position}}
+\index{get\_position@{get\_position}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_position()}{get\_position()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} Unit\+::get\+\_\+position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Reimplemented from \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a6ac320a631a1d2829450f64a1e8681e8}\label{classrmn_1_1Unit_a6ac320a631a1d2829450f64a1e8681e8}} 
+\index{rmn::Unit@{rmn::Unit}!get\_price\_per@{get\_price\_per}}
+\index{get\_price\_per@{get\_price\_per}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_price\_per()}{get\_price\_per()}}
+{\footnotesize\ttfamily int rmn\+::\+Unit\+::get\+\_\+price\+\_\+per (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_aaabb5a18b14543d0f0d5e2cdd70ba698}\label{classrmn_1_1Unit_aaabb5a18b14543d0f0d5e2cdd70ba698}} 
+\index{rmn::Unit@{rmn::Unit}!get\_tech\_req@{get\_tech\_req}}
+\index{get\_tech\_req@{get\_tech\_req}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{get\_tech\_req()}{get\_tech\_req()}}
+{\footnotesize\ttfamily std\+::string rmn\+::\+Unit\+::get\+\_\+tech\+\_\+req (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a46d8dd4bda97d09ee0ff55a28b843869}\label{classrmn_1_1Unit_a46d8dd4bda97d09ee0ff55a28b843869}} 
+\index{rmn::Unit@{rmn::Unit}!my\_type@{my\_type}}
+\index{my\_type@{my\_type}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{my\_type()}{my\_type()}}
+{\footnotesize\ttfamily int Unit\+::my\+\_\+type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+typ -\/ budynek, czy jednostka 
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity_a85d337739091b930a5514c5cf0d9463e}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a0e8544c9dc0e41f32bc87f56368ea339}\label{classrmn_1_1Unit_a0e8544c9dc0e41f32bc87f56368ea339}} 
+\index{rmn::Unit@{rmn::Unit}!new\_orders@{new\_orders}}
+\index{new\_orders@{new\_orders}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{new\_orders()}{new\_orders()}}
+{\footnotesize\ttfamily void Unit\+::new\+\_\+orders (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classrmn_1_1Order}{Order}} $\ast$}]{order }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+skasuj poprzednie rozkazy i wydaj nowe 
+
+
+
+Reimplemented from \mbox{\hyperlink{classrmn_1_1Entity_ae219038aaf6176f5d8b63ebb26dc4b06}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_ac7539d91c13b686fbe0fbde2ba89de63}\label{classrmn_1_1Unit_ac7539d91c13b686fbe0fbde2ba89de63}} 
+\index{rmn::Unit@{rmn::Unit}!recieve\_damage@{recieve\_damage}}
+\index{recieve\_damage@{recieve\_damage}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{recieve\_damage()}{recieve\_damage()}}
+{\footnotesize\ttfamily bool Unit\+::recieve\+\_\+damage (\begin{DoxyParamCaption}\item[{int}]{damage }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+otrzymaj uszkodzenia 
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity_af666756769c151b0fd67aa58a67a02b0}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_aa0082d959a01f921c00739eae9f2aab5}\label{classrmn_1_1Unit_aa0082d959a01f921c00739eae9f2aab5}} 
+\index{rmn::Unit@{rmn::Unit}!set\_hp@{set\_hp}}
+\index{set\_hp@{set\_hp}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{set\_hp()}{set\_hp()}}
+{\footnotesize\ttfamily void Unit\+::set\+\_\+hp (\begin{DoxyParamCaption}\item[{int}]{\+\_\+hp }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a2abb7228c0dd06c399f67f948c65e220}\label{classrmn_1_1Unit_a2abb7228c0dd06c399f67f948c65e220}} 
+\index{rmn::Unit@{rmn::Unit}!set\_is\_selected@{set\_is\_selected}}
+\index{set\_is\_selected@{set\_is\_selected}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{set\_is\_selected()}{set\_is\_selected()}}
+{\footnotesize\ttfamily void rmn\+::\+Unit\+::set\+\_\+is\+\_\+selected (\begin{DoxyParamCaption}\item[{bool}]{\+\_\+is\+\_\+selected,  }\item[{bool}]{single\+\_\+click\+\_\+select = {\ttfamily false} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a0693acf7c7d6a144abdd219ccc69cd35}\label{classrmn_1_1Unit_a0693acf7c7d6a144abdd219ccc69cd35}} 
+\index{rmn::Unit@{rmn::Unit}!set\_max\_hp@{set\_max\_hp}}
+\index{set\_max\_hp@{set\_max\_hp}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{set\_max\_hp()}{set\_max\_hp()}}
+{\footnotesize\ttfamily void Unit\+::set\+\_\+max\+\_\+hp (\begin{DoxyParamCaption}\item[{int}]{\+\_\+max\+\_\+hp }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a7e1abaf8543e990a3e45c51f38bffb4a}\label{classrmn_1_1Unit_a7e1abaf8543e990a3e45c51f38bffb4a}} 
+\index{rmn::Unit@{rmn::Unit}!set\_my\_anim@{set\_my\_anim}}
+\index{set\_my\_anim@{set\_my\_anim}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{set\_my\_anim()}{set\_my\_anim()}}
+{\footnotesize\ttfamily void rmn\+::\+Unit\+::set\+\_\+my\+\_\+anim (\begin{DoxyParamCaption}\item[{std\+::string}]{\+\_\+anim }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a89b86a372b26778a416b23c1ec05e1ee}\label{classrmn_1_1Unit_a89b86a372b26778a416b23c1ec05e1ee}} 
+\index{rmn::Unit@{rmn::Unit}!set\_position@{set\_position}}
+\index{set\_position@{set\_position}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{set\_position()}{set\_position()}}
+{\footnotesize\ttfamily void Unit\+::set\+\_\+position (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}}}]{new\+\_\+position }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+teleportuj jednostke do 
+
+
+
+Reimplemented from \mbox{\hyperlink{classrmn_1_1Entity_a4e4d9202970b74ce6819edee23c63fbe}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a128e8911d2c7d805f861c69befe4fc86}\label{classrmn_1_1Unit_a128e8911d2c7d805f861c69befe4fc86}} 
+\index{rmn::Unit@{rmn::Unit}!set\_price\_per@{set\_price\_per}}
+\index{set\_price\_per@{set\_price\_per}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{set\_price\_per()}{set\_price\_per()}}
+{\footnotesize\ttfamily void rmn\+::\+Unit\+::set\+\_\+price\+\_\+per (\begin{DoxyParamCaption}\item[{int}]{\+\_\+price\+\_\+per }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_a1d712bfba8d83145953b8143f5923578}\label{classrmn_1_1Unit_a1d712bfba8d83145953b8143f5923578}} 
+\index{rmn::Unit@{rmn::Unit}!set\_tech\_req@{set\_tech\_req}}
+\index{set\_tech\_req@{set\_tech\_req}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{set\_tech\_req()}{set\_tech\_req()}}
+{\footnotesize\ttfamily void rmn\+::\+Unit\+::set\+\_\+tech\+\_\+req (\begin{DoxyParamCaption}\item[{std\+::string}]{\+\_\+tech\+\_\+req }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}}.
+
+\mbox{\Hypertarget{classrmn_1_1Unit_ab75dd2c60e9893da64b04b77be1a80c5}\label{classrmn_1_1Unit_ab75dd2c60e9893da64b04b77be1a80c5}} 
+\index{rmn::Unit@{rmn::Unit}!update@{update}}
+\index{update@{update}!rmn::Unit@{rmn::Unit}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Unit\+::update (\begin{DoxyParamCaption}\item[{float}]{delta\+\_\+time }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+aktualizacja poruszania sie, animacji, strzelania i AI 
+
+
+
+Implements \mbox{\hyperlink{classrmn_1_1Entity_af03f4401dae80c2da580e40d54e0b573}{rmn\+::\+Entity}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/Unit.\+h\item 
+include/Unit.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,6 @@
+<map id="rmn::Deployable_unit" name="rmn::Deployable_unit">
+<area shape="rect" id="node1" title="jednostka ktora potrzebuje chwili aby sie rozstawic i rozpoczac ostrzal" alt="" coords="5,247,168,273"/>
+<area shape="rect" id="node2" href="$classrmn_1_1Unit.html" title="klasa jednostek. Wszystko co jezdzi/chodzi po mapie" alt="" coords="45,171,128,197"/>
+<area shape="rect" id="node3" href="$classrmn_1_1Entity.html" title="klasa wirtualna. Uogolnienie wszystkich bytow na mapie." alt="" coords="39,95,134,121"/>
+<area shape="rect" id="node4" href="$classrmn_1_1Vect2.html" title="wektor 2d" alt="" coords="41,5,133,32"/>
+</map>

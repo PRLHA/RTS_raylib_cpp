@@ -1,0 +1,101 @@
+\hypertarget{Entity__manager_8h_source}{}\doxysection{Entity\+\_\+manager.\+h}
+\label{Entity__manager_8h_source}\index{include/Entity\_manager.h@{include/Entity\_manager.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include <chrono>}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <map>}}
+\DoxyCodeLine{6 }
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Entity.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Order.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Vect2.h"{}}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}raylib.h"{}}}
+\DoxyCodeLine{11 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{12 \{   }
+\DoxyCodeLine{14 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}}
+\DoxyCodeLine{15 \{}
+\DoxyCodeLine{16     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}* ms\_instance;}
+\DoxyCodeLine{17 }
+\DoxyCodeLine{18 \textcolor{keyword}{private}:}
+\DoxyCodeLine{19     \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{20     \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}\& operator=(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{21     \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}(\mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{22     \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}\& operator=(\mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{23     }
+\DoxyCodeLine{24     std::vector<std::shared\_ptr<Entity>> alive\_entities; }
+\DoxyCodeLine{25     \textcolor{comment}{//std::vector<std::unique\_ptr<Entity>> alive\_entities;}}
+\DoxyCodeLine{26     std::vector<std::weak\_ptr<Entity>> selected\_entities; }
+\DoxyCodeLine{27     \textcolor{keywordtype}{int} entities\_to\_kill;}
+\DoxyCodeLine{28     }
+\DoxyCodeLine{29     std::map<int, std::vector<std::string>> lost\_primaries; }
+\DoxyCodeLine{30     \textcolor{keywordtype}{bool} tech\_lost\_this\_update = \textcolor{keyword}{false}; }
+\DoxyCodeLine{31     }
+\DoxyCodeLine{32     \textcolor{keywordtype}{float} spawn\_timer = 7.0f;}
+\DoxyCodeLine{33     \textcolor{keywordtype}{int} wave\_ix = 0;}
+\DoxyCodeLine{34     }
+\DoxyCodeLine{35     \textcolor{keywordtype}{int} difficulty;}
+\DoxyCodeLine{36 \textcolor{keyword}{public}:}
+\DoxyCodeLine{37     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}* Instance();}
+\DoxyCodeLine{38     \textcolor{keyword}{static} \textcolor{keywordtype}{void} Release();}
+\DoxyCodeLine{39     }
+\DoxyCodeLine{40     \textcolor{comment}{//affecting entities}}
+\DoxyCodeLine{42 \textcolor{comment}{}    \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a39be2739733ec570dcd36013d04c3812}{Update}}();}
+\DoxyCodeLine{43     \textcolor{keywordtype}{bool} Damage\_entity(\textcolor{keywordtype}{int} entity\_ix, \textcolor{keywordtype}{int} damage);}
+\DoxyCodeLine{44     }
+\DoxyCodeLine{46     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_ace1602cb3bf7fc1b6c9602d173834800}{Damage\_entities\_in\_area}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{int} damage, \textcolor{keywordtype}{float} range = 1.0f);}
+\DoxyCodeLine{47     }
+\DoxyCodeLine{49     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_adc0becc97c59f1cad406b18abd12942e}{Damage\_allied\_in\_area}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{int} damage, \textcolor{keywordtype}{float} range, \textcolor{keywordtype}{int} owner);}
+\DoxyCodeLine{50     }
+\DoxyCodeLine{52     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Entity__manager_ad0159fefd37ebf7de4487a98055cc965}{Destroy\_entity}}(\mbox{\hyperlink{classrmn_1_1Entity}{Entity}}* entity\_ptr);\textcolor{comment}{// delete later}}
+\DoxyCodeLine{53     }
+\DoxyCodeLine{55     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a36c8957e11ff94be236afbf81bd07d7d}{Increment\_entities\_to\_kill}}();}
+\DoxyCodeLine{56     }
+\DoxyCodeLine{61     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a6657a189d300f59762e45440a3ff8de3}{Spawn\_entity}}(\mbox{\hyperlink{classrmn_1_1Entity}{Entity}}\& spawned\_entity\_ptr, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \_pos, \textcolor{keywordtype}{int} \_owner\_id = 1);}
+\DoxyCodeLine{62     }
+\DoxyCodeLine{64     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Entity__manager_a8801576b49481cda48466f6bdd0b60da}{pass\_orders}}(\mbox{\hyperlink{classrmn_1_1Order}{Order}} passed\_order);}
+\DoxyCodeLine{65     }
+\DoxyCodeLine{66     \textcolor{comment}{//selecting entities}}
+\DoxyCodeLine{67     }
+\DoxyCodeLine{69     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Entity__manager_a9cb09e5384398ebf9e875a3ab3de2821}{Select\_entities}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{int} \_owner\_id = 1, \textcolor{keywordtype}{float} range = 1.0f);}
+\DoxyCodeLine{71     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Entity__manager_a9cb09e5384398ebf9e875a3ab3de2821}{Select\_entities}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos\_a, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos\_b, \textcolor{keywordtype}{int} \_owner\_id = 1);}
+\DoxyCodeLine{72     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Entity__manager_a9cb09e5384398ebf9e875a3ab3de2821}{Select\_entities}}(\textcolor{keywordtype}{int} ix);\textcolor{comment}{//debug only}}
+\DoxyCodeLine{73     \textcolor{keywordtype}{void} Deselect\_all();}
+\DoxyCodeLine{74     }
+\DoxyCodeLine{78     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a7d03fec5b489ba4cd58e28d9ff8b47c8}{Signal\_primary\_tech\_lost}}(\textcolor{keywordtype}{int} tech\_owner, std::string tech\_name);}
+\DoxyCodeLine{79     }
+\DoxyCodeLine{81     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a934f9fd738f822874304b18a2aa4f978}{Reselect\_primary\_tech}}();}
+\DoxyCodeLine{82     }
+\DoxyCodeLine{83     \textcolor{comment}{//returning entities close to}}
+\DoxyCodeLine{84     std::weak\_ptr<rmn::Entity> Get\_closest\_entity(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{float} range = 1.0f) \textcolor{keyword}{const};}
+\DoxyCodeLine{85     std::weak\_ptr<rmn::Entity> Get\_closest\_entity\_of\_type(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{float} range = 1.0f, \textcolor{keywordtype}{int} ent\_type = 1) \textcolor{keyword}{const};}
+\DoxyCodeLine{86     std::weak\_ptr<rmn::Entity> Get\_closest\_allied\_entity\_of\_type(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{float} range = 1.0f, \textcolor{keywordtype}{int} owner = 0, \textcolor{keywordtype}{int} ent\_type = 1) \textcolor{keyword}{const};}
+\DoxyCodeLine{87     std::weak\_ptr<rmn::Entity> Get\_closest\_enemy\_entity(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{float} range = 1.0f, \textcolor{keywordtype}{int} owner = 0) \textcolor{keyword}{const};}
+\DoxyCodeLine{88     }
+\DoxyCodeLine{89     \textcolor{comment}{//DEBUG PURPOSES ONLY!}}
+\DoxyCodeLine{90     std::string display\_all\_alive\_entities();}
+\DoxyCodeLine{91     std::string display\_selected\_entities();}
+\DoxyCodeLine{92     }
+\DoxyCodeLine{93     \textcolor{keywordtype}{float} delta\_time();}
+\DoxyCodeLine{95     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a35dbe062155779db968837e33f3766d9}{draw\_entities}}(Texture2D texture, \textcolor{keywordtype}{int} side);}
+\DoxyCodeLine{97     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a35dbe062155779db968837e33f3766d9}{draw\_entities}}(Texture2D texture\_tanks, Texture2D texture\_buildings, \textcolor{keywordtype}{int} side);}
+\DoxyCodeLine{99     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a35dbe062155779db968837e33f3766d9}{draw\_entities}}(Texture2D texture\_tanks, Texture2D texture\_buildings, Texture2D texture\_buildingsB, Texture2D texture\_buildingsC, \textcolor{keywordtype}{int} side);}
+\DoxyCodeLine{100     }
+\DoxyCodeLine{103     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity__manager_a72c9d150e869cec8483caf35a901aa1d}{Spawn\_wave\_and\_attack}}(\textcolor{keywordtype}{int} ix);}
+\DoxyCodeLine{104     }
+\DoxyCodeLine{105     \textcolor{keywordtype}{void} set\_difficulty(\textcolor{keywordtype}{int} diff)}
+\DoxyCodeLine{106     \{}
+\DoxyCodeLine{107         difficulty = diff;}
+\DoxyCodeLine{108     \}}
+\DoxyCodeLine{109 \textcolor{keyword}{private}:}
+\DoxyCodeLine{110     \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\_manager}}();}
+\DoxyCodeLine{111     \mbox{\hyperlink{classrmn_1_1Entity__manager}{\string~Entity\_manager}}();}
+\DoxyCodeLine{112     }
+\DoxyCodeLine{113     std::chrono::steady\_clock::time\_point last\_time;}
+\DoxyCodeLine{114 \};}
+\DoxyCodeLine{115 }
+\DoxyCodeLine{116 \}}
+\DoxyCodeLine{117 }
+
+\end{DoxyCode}

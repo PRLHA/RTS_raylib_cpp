@@ -1,0 +1,81 @@
+\hypertarget{Entity_8h_source}{}\doxysection{Entity.\+h}
+\label{Entity_8h_source}\index{include/Entity.h@{include/Entity.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include <string>}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include "{}Draw\_Routines.h"{}}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}Vect2.h"{}}}
+\DoxyCodeLine{5 }
+\DoxyCodeLine{6 }
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Order\_fwd.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Order.h"{}}}
+\DoxyCodeLine{9 }
+\DoxyCodeLine{10 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{11 \{}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{14 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Entity}{Entity}}}
+\DoxyCodeLine{15 \{}
+\DoxyCodeLine{16 \textcolor{keyword}{private}:}
+\DoxyCodeLine{17     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} sight() \{\}}
+\DoxyCodeLine{18 \textcolor{keyword}{protected}:}
+\DoxyCodeLine{19     \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} position;}
+\DoxyCodeLine{20     \textcolor{keywordtype}{int} hp;}
+\DoxyCodeLine{21     \textcolor{keywordtype}{int} max\_hp;}
+\DoxyCodeLine{22     \textcolor{keywordtype}{bool} is\_allready\_dead = \textcolor{keyword}{false};}
+\DoxyCodeLine{23     \textcolor{keywordtype}{bool} is\_selected = \textcolor{keyword}{false};}
+\DoxyCodeLine{24     std::string \mbox{\hyperlink{classrmn_1_1Entity_a66e5e55d520a36dd032e5a2c80adb52e}{my\_anim}}; }
+\DoxyCodeLine{25     std::string \mbox{\hyperlink{classrmn_1_1Entity_abd707c2200a03e0831fe255496763f68}{tech\_req}} = \textcolor{stringliteral}{"{}"{}}; }
+\DoxyCodeLine{26     \textcolor{keywordtype}{int} \mbox{\hyperlink{classrmn_1_1Entity_ad94f26c0384d500e478f34479f6a7a93}{price\_per}} = 0; }
+\DoxyCodeLine{27     \textcolor{comment}{//current\_orders}}
+\DoxyCodeLine{28     \textcolor{keywordtype}{float} anim\_time = 0.0f;}
+\DoxyCodeLine{29     \textcolor{keywordtype}{int} anim\_cond = 0;}
+\DoxyCodeLine{30 \textcolor{keyword}{public}:}
+\DoxyCodeLine{31     \mbox{\hyperlink{classrmn_1_1Entity}{Entity}}();}
+\DoxyCodeLine{32     \textcolor{keyword}{virtual} \mbox{\hyperlink{classrmn_1_1Entity}{\string~Entity}}() = \textcolor{keywordflow}{default};}
+\DoxyCodeLine{33     \mbox{\hyperlink{classrmn_1_1Entity}{Entity}}(\mbox{\hyperlink{classrmn_1_1Entity}{Entity}} \textcolor{keyword}{const}\& other) = \textcolor{keywordflow}{default};}
+\DoxyCodeLine{34     \mbox{\hyperlink{classrmn_1_1Entity}{Entity}}(\mbox{\hyperlink{classrmn_1_1Entity}{Entity}} \&\& other) = \textcolor{keywordflow}{default};}
+\DoxyCodeLine{35     }
+\DoxyCodeLine{36     std::string name;}
+\DoxyCodeLine{37     \textcolor{keywordtype}{unsigned} \textcolor{keywordtype}{short} \textcolor{keywordtype}{int} owner\_id;}
+\DoxyCodeLine{38     }
+\DoxyCodeLine{39     \textcolor{keyword}{virtual} \mbox{\hyperlink{classrmn_1_1Entity}{Entity}}* Clone() \textcolor{keyword}{const} = 0;}
+\DoxyCodeLine{40     }
+\DoxyCodeLine{42     \textcolor{keyword}{virtual} \textcolor{keywordtype}{int} \mbox{\hyperlink{classrmn_1_1Entity_a85d337739091b930a5514c5cf0d9463e}{my\_type}}() = 0;}
+\DoxyCodeLine{43     }
+\DoxyCodeLine{45     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity_af03f4401dae80c2da580e40d54e0b573}{update}}(\textcolor{keywordtype}{float} delta\_time) = 0;}
+\DoxyCodeLine{46     }
+\DoxyCodeLine{48     \textcolor{keyword}{virtual} \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Entity_af666756769c151b0fd67aa58a67a02b0}{recieve\_damage}}(\textcolor{keywordtype}{int} damage) = 0;}
+\DoxyCodeLine{49     }
+\DoxyCodeLine{51     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity_adb708c5dd0bb1c084949e9c415955619}{death}}() \{\}; \textcolor{comment}{//spaghetti continues!}}
+\DoxyCodeLine{52     }
+\DoxyCodeLine{54     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity_ae219038aaf6176f5d8b63ebb26dc4b06}{new\_orders}}(\mbox{\hyperlink{classrmn_1_1Order}{Order}}* order) \{\};}
+\DoxyCodeLine{55     }
+\DoxyCodeLine{57     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Entity_a4e4d9202970b74ce6819edee23c63fbe}{set\_position}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} new\_position) \{\};}
+\DoxyCodeLine{58     \textcolor{keyword}{virtual} \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} get\_position()\textcolor{keyword}{ const }\{\textcolor{keywordflow}{return} Vect2::zeros();\};}
+\DoxyCodeLine{59     }
+\DoxyCodeLine{60     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} set\_max\_hp(\textcolor{keywordtype}{int} \_max\_hp) = 0;}
+\DoxyCodeLine{61     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} set\_hp(\textcolor{keywordtype}{int} \_hp) = 0;}
+\DoxyCodeLine{62     }
+\DoxyCodeLine{63     \textcolor{keyword}{virtual} \textcolor{keywordtype}{int} get\_max\_hp() = 0;}
+\DoxyCodeLine{64     \textcolor{keyword}{virtual} \textcolor{keywordtype}{int} get\_hp() = 0;}
+\DoxyCodeLine{65     }
+\DoxyCodeLine{66     \textcolor{keyword}{virtual} \textcolor{keywordtype}{bool} get\_is\_dead() = 0;}
+\DoxyCodeLine{67     \textcolor{keyword}{virtual} std::string get\_my\_anim() \textcolor{keyword}{const} = 0;}
+\DoxyCodeLine{68     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} set\_my\_anim(std::string \_anim) = 0;}
+\DoxyCodeLine{69     \textcolor{keyword}{virtual} std::string get\_tech\_req() = 0;}
+\DoxyCodeLine{70     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} set\_tech\_req(std::string \_tech\_req) = 0;}
+\DoxyCodeLine{71     \textcolor{keyword}{virtual} \textcolor{keywordtype}{int} get\_price\_per() = 0;}
+\DoxyCodeLine{72     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} set\_price\_per(\textcolor{keywordtype}{int} \_price\_per) = 0;}
+\DoxyCodeLine{73     }
+\DoxyCodeLine{74     \textcolor{keyword}{virtual} \textcolor{keywordtype}{void} set\_is\_selected(\textcolor{keywordtype}{bool} \_is\_selected, \textcolor{keywordtype}{bool} single\_click\_select = \textcolor{keyword}{false}) = 0;}
+\DoxyCodeLine{75     \textcolor{keyword}{virtual} \textcolor{keywordtype}{int} get\_is\_selected() = 0;}
+\DoxyCodeLine{76     }
+\DoxyCodeLine{77     \textcolor{keyword}{virtual} \textcolor{keywordtype}{float} get\_anim\_time() = 0;}
+\DoxyCodeLine{78     \textcolor{keyword}{virtual} \textcolor{keywordtype}{int} get\_anim\_condition() = 0;}
+\DoxyCodeLine{79     }
+\DoxyCodeLine{80     \textcolor{keyword}{virtual} Vect2 get\_direction() = 0;}
+\DoxyCodeLine{81     \};}
+\DoxyCodeLine{82 \}}
+
+\end{DoxyCode}

@@ -1,0 +1,48 @@
+\hypertarget{Weapon_8h_source}{}\doxysection{Weapon.\+h}
+\label{Weapon_8h_source}\index{include/Weapon.h@{include/Weapon.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include "{}Entity.h"{}}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}Renderer.h"{}}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include "{}Beam.h"{}}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}raylib.h"{}}}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{9 \{}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{12 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}}}
+\DoxyCodeLine{13 \{}
+\DoxyCodeLine{14 \textcolor{keyword}{public}:}
+\DoxyCodeLine{15     \mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}}();}
+\DoxyCodeLine{16     \mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}}(std::string \_name, \textcolor{keywordtype}{float} \_damage, \textcolor{keywordtype}{float} \_range, \textcolor{keywordtype}{float} \_rtime, \mbox{\hyperlink{classrmn_1_1Beam}{Beam}}* \_beam);}
+\DoxyCodeLine{17     \mbox{\hyperlink{classrmn_1_1Weapon}{\string~Weapon}}();}
+\DoxyCodeLine{18     \mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}}* Clone();}
+\DoxyCodeLine{19     }
+\DoxyCodeLine{20     \textcolor{keywordtype}{bool} fire\_at\_target(\mbox{\hyperlink{classrmn_1_1Vect2}{rmn::Vect2}} pos, std::weak\_ptr<Entity> ptr);}
+\DoxyCodeLine{21     \textcolor{keywordtype}{bool} is\_target\_in\_range(\mbox{\hyperlink{classrmn_1_1Vect2}{rmn::Vect2}} pos, std::weak\_ptr<Entity> ptr);}
+\DoxyCodeLine{22     }
+\DoxyCodeLine{23     \textcolor{keywordtype}{void} assign\_owner(\mbox{\hyperlink{classrmn_1_1Entity}{Entity}}* \_owner);}
+\DoxyCodeLine{24     \textcolor{keywordtype}{void} assign\_beam(\mbox{\hyperlink{classrmn_1_1Beam}{Beam}}* \_beam);}
+\DoxyCodeLine{25     \textcolor{keywordtype}{void} print\_debug\_info();}
+\DoxyCodeLine{26     \textcolor{keywordtype}{float} get\_range\_sqr()}
+\DoxyCodeLine{27     \{}
+\DoxyCodeLine{28         \textcolor{keywordflow}{return} range\_sqared;}
+\DoxyCodeLine{29     \}}
+\DoxyCodeLine{30     }
+\DoxyCodeLine{31     std::string name; \textcolor{comment}{// getter i setter bylyby lepsze, ale to jest potrzebne tylko na poczatku programu}}
+\DoxyCodeLine{32 \textcolor{keyword}{private}:}
+\DoxyCodeLine{33     \textcolor{keywordtype}{float} damage;}
+\DoxyCodeLine{34     \textcolor{keywordtype}{float} range\_sqared;}
+\DoxyCodeLine{35     \textcolor{keywordtype}{float} reload\_time;}
+\DoxyCodeLine{36     \textcolor{keywordtype}{float} last\_fired;}
+\DoxyCodeLine{37     }
+\DoxyCodeLine{38     \mbox{\hyperlink{classrmn_1_1Entity}{Entity}}* owner;}
+\DoxyCodeLine{39     \mbox{\hyperlink{classrmn_1_1Beam}{Beam}}* beam;}
+\DoxyCodeLine{40 \};}
+\DoxyCodeLine{41 }
+\DoxyCodeLine{42 \}}
+\DoxyCodeLine{43 }
+
+\end{DoxyCode}

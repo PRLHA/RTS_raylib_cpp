@@ -1,0 +1,32 @@
+\hypertarget{Deployable__unit_8h_source}{}\doxysection{Deployable\+\_\+unit.\+h}
+\label{Deployable__unit_8h_source}\index{include/Deployable\_unit.h@{include/Deployable\_unit.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include "{}Unit.h"{}}}
+\DoxyCodeLine{3 }
+\DoxyCodeLine{4 }
+\DoxyCodeLine{5 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{6 \{}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{9 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Deployable__unit}{Deployable\_unit}} : \textcolor{keyword}{public} \mbox{\hyperlink{classrmn_1_1Unit}{Unit}}}
+\DoxyCodeLine{10 \{}
+\DoxyCodeLine{11 \textcolor{keyword}{private}:}
+\DoxyCodeLine{12 \textcolor{keywordtype}{float} deploy\_time = 8.0f;}
+\DoxyCodeLine{13 \textcolor{keywordtype}{float} deploy\_progress = 0.0f;}
+\DoxyCodeLine{14 \textcolor{keywordtype}{bool} fire\_weapon(\mbox{\hyperlink{classrmn_1_1Vect2}{rmn::Vect2}} pos, std::weak\_ptr<Entity> tgt);}
+\DoxyCodeLine{15 \textcolor{keyword}{public}:}
+\DoxyCodeLine{16     \mbox{\hyperlink{classrmn_1_1Deployable__unit}{Deployable\_unit}}();}
+\DoxyCodeLine{17     \mbox{\hyperlink{classrmn_1_1Deployable__unit}{\string~Deployable\_unit}}();}
+\DoxyCodeLine{18     \mbox{\hyperlink{classrmn_1_1Deployable__unit}{Deployable\_unit}}(\mbox{\hyperlink{classrmn_1_1Deployable__unit}{Deployable\_unit}} \textcolor{keyword}{const}\& other) : \mbox{\hyperlink{classrmn_1_1Unit}{Unit}}(other), deploy\_time(other.deploy\_time), deploy\_progress(other.deploy\_progress) \{\}}
+\DoxyCodeLine{19     \mbox{\hyperlink{classrmn_1_1Deployable__unit}{Deployable\_unit}}(\mbox{\hyperlink{classrmn_1_1Deployable__unit}{Deployable\_unit}} \&\& other) = \textcolor{keywordflow}{default};}
+\DoxyCodeLine{20     }
+\DoxyCodeLine{21     \mbox{\hyperlink{classrmn_1_1Deployable__unit}{Deployable\_unit}}* Clone() \textcolor{keyword}{const};}
+\DoxyCodeLine{22     }
+\DoxyCodeLine{23     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Deployable__unit_a27916d9c1e55b56bb60710e9b82fba79}{update}}(\textcolor{keywordtype}{float} delta\_time);}
+\DoxyCodeLine{24 \};}
+\DoxyCodeLine{25 }
+\DoxyCodeLine{26 \}}
+\DoxyCodeLine{27 }
+
+\end{DoxyCode}

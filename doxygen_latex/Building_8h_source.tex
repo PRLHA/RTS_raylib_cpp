@@ -1,0 +1,115 @@
+\hypertarget{Building_8h_source}{}\doxysection{Building.\+h}
+\label{Building_8h_source}\index{include/Building.h@{include/Building.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 }
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include "{}Entity.h"{}}}
+\DoxyCodeLine{4 }
+\DoxyCodeLine{5 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{6 \{}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Building}{Building}} : \textcolor{keyword}{public} \mbox{\hyperlink{classrmn_1_1Entity}{Entity}}}
+\DoxyCodeLine{9 \{}
+\DoxyCodeLine{10 \textcolor{keyword}{public}:}
+\DoxyCodeLine{11     \mbox{\hyperlink{classrmn_1_1Building}{Building}}();}
+\DoxyCodeLine{12     \mbox{\hyperlink{classrmn_1_1Building}{\string~Building}}();}
+\DoxyCodeLine{13     }
+\DoxyCodeLine{14     \mbox{\hyperlink{classrmn_1_1Building}{Building}}* Clone() \textcolor{keyword}{const};}
+\DoxyCodeLine{15     }
+\DoxyCodeLine{16     }
+\DoxyCodeLine{17     \textcolor{keywordtype}{int} \mbox{\hyperlink{classrmn_1_1Building_aa8781239faa2a09e3751c6a36317e1ff}{my\_type}}();}
+\DoxyCodeLine{18     }
+\DoxyCodeLine{19     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Building_af9d6ac964919e0175a685dfc6cb5f34e}{update}}(\textcolor{keywordtype}{float} delta\_time);}
+\DoxyCodeLine{20     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Building_a7941b8fb98931a6397ceb8b8284ce0e5}{recieve\_damage}}(\textcolor{keywordtype}{int} damage);}
+\DoxyCodeLine{21     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Building_aa47738ce659865deef4111a287c7203d}{death}}();}
+\DoxyCodeLine{22     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Building_ab2718afc37edb98e4d40df1a8956016b}{new\_orders}}(\mbox{\hyperlink{classrmn_1_1Order}{Order}}* order);}
+\DoxyCodeLine{23     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Building_aea4fb66ad413cf67752c25677e6dc03d}{set\_position}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} new\_position);}
+\DoxyCodeLine{24     \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} get\_position() \textcolor{keyword}{const};}
+\DoxyCodeLine{25     }
+\DoxyCodeLine{26     \textcolor{keywordtype}{void} set\_max\_hp(\textcolor{keywordtype}{int} \_max\_hp);}
+\DoxyCodeLine{27     \textcolor{keywordtype}{void} set\_hp(\textcolor{keywordtype}{int} \_hp);}
+\DoxyCodeLine{28     }
+\DoxyCodeLine{29     \textcolor{keywordtype}{int} get\_max\_hp()}
+\DoxyCodeLine{30     \{}
+\DoxyCodeLine{31         \textcolor{keywordflow}{return} max\_hp;}
+\DoxyCodeLine{32     \}}
+\DoxyCodeLine{33     }
+\DoxyCodeLine{34     \textcolor{keywordtype}{int} get\_hp()}
+\DoxyCodeLine{35     \{}
+\DoxyCodeLine{36         \textcolor{keywordflow}{return} hp;}
+\DoxyCodeLine{37     \}}
+\DoxyCodeLine{38     }
+\DoxyCodeLine{39     \textcolor{keywordtype}{bool} get\_is\_dead()}
+\DoxyCodeLine{40     \{}
+\DoxyCodeLine{41         \textcolor{keywordflow}{return} is\_allready\_dead;}
+\DoxyCodeLine{42     \}}
+\DoxyCodeLine{43     }
+\DoxyCodeLine{44     std::string get\_my\_anim()\textcolor{keyword}{ const}}
+\DoxyCodeLine{45 \textcolor{keyword}{    }\{}
+\DoxyCodeLine{46         \textcolor{keywordflow}{return} \mbox{\hyperlink{classrmn_1_1Entity_a66e5e55d520a36dd032e5a2c80adb52e}{my\_anim}};}
+\DoxyCodeLine{47     \}}
+\DoxyCodeLine{48     }
+\DoxyCodeLine{49     \textcolor{keywordtype}{void} set\_my\_anim(std::string \_anim)}
+\DoxyCodeLine{50     \{}
+\DoxyCodeLine{51         \mbox{\hyperlink{classrmn_1_1Entity_a66e5e55d520a36dd032e5a2c80adb52e}{my\_anim}} = \_anim;}
+\DoxyCodeLine{52     \}}
+\DoxyCodeLine{53     }
+\DoxyCodeLine{54     std::string get\_tech\_req()}
+\DoxyCodeLine{55     \{}
+\DoxyCodeLine{56         \textcolor{keywordflow}{return} \mbox{\hyperlink{classrmn_1_1Entity_abd707c2200a03e0831fe255496763f68}{tech\_req}};}
+\DoxyCodeLine{57     \}}
+\DoxyCodeLine{58     }
+\DoxyCodeLine{59     \textcolor{keywordtype}{void} set\_tech\_req(std::string \_tech\_req)}
+\DoxyCodeLine{60     \{}
+\DoxyCodeLine{61         \mbox{\hyperlink{classrmn_1_1Entity_abd707c2200a03e0831fe255496763f68}{tech\_req}} = \_tech\_req;}
+\DoxyCodeLine{62     \}}
+\DoxyCodeLine{63     }
+\DoxyCodeLine{64     \textcolor{keywordtype}{int} get\_price\_per()}
+\DoxyCodeLine{65     \{}
+\DoxyCodeLine{66         \textcolor{keywordflow}{return} \mbox{\hyperlink{classrmn_1_1Entity_ad94f26c0384d500e478f34479f6a7a93}{price\_per}};}
+\DoxyCodeLine{67     \}}
+\DoxyCodeLine{68     }
+\DoxyCodeLine{69     \textcolor{keywordtype}{void} set\_price\_per(\textcolor{keywordtype}{int} \_price\_per)}
+\DoxyCodeLine{70     \{}
+\DoxyCodeLine{71         \mbox{\hyperlink{classrmn_1_1Entity_ad94f26c0384d500e478f34479f6a7a93}{price\_per}} = \_price\_per;}
+\DoxyCodeLine{72     \}}
+\DoxyCodeLine{73     }
+\DoxyCodeLine{74     \textcolor{keywordtype}{void} set\_is\_selected(\textcolor{keywordtype}{bool} \_is\_selected, \textcolor{keywordtype}{bool} single\_click\_select = \textcolor{keyword}{false})}
+\DoxyCodeLine{75     \{}
+\DoxyCodeLine{76         \textcolor{comment}{//nie zaznaczamy budynkow;}}
+\DoxyCodeLine{77         \textcolor{keywordflow}{if}(single\_click\_select)}
+\DoxyCodeLine{78         \{}
+\DoxyCodeLine{79             is\_selected = \_is\_selected;}
+\DoxyCodeLine{80         \}}
+\DoxyCodeLine{81         \textcolor{keywordflow}{else} \textcolor{keywordflow}{if} (\_is\_selected == \textcolor{keyword}{false})}
+\DoxyCodeLine{82         \{}
+\DoxyCodeLine{83             is\_selected = \textcolor{keyword}{false};}
+\DoxyCodeLine{84         \}}
+\DoxyCodeLine{85     \}}
+\DoxyCodeLine{86     }
+\DoxyCodeLine{87     \textcolor{keywordtype}{int} get\_is\_selected()}
+\DoxyCodeLine{88     \{}
+\DoxyCodeLine{89         \textcolor{keywordflow}{return} is\_selected;}
+\DoxyCodeLine{90     \}}
+\DoxyCodeLine{91     }
+\DoxyCodeLine{92     \textcolor{keywordtype}{float} get\_anim\_time()}
+\DoxyCodeLine{93     \{}
+\DoxyCodeLine{94         \textcolor{keywordflow}{return} anim\_time;}
+\DoxyCodeLine{95     \}}
+\DoxyCodeLine{96     }
+\DoxyCodeLine{97     \textcolor{keywordtype}{int} get\_anim\_condition()}
+\DoxyCodeLine{98     \{}
+\DoxyCodeLine{99         \textcolor{keywordflow}{return} anim\_cond;}
+\DoxyCodeLine{100     \}}
+\DoxyCodeLine{101     }
+\DoxyCodeLine{102      \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} get\_direction()}
+\DoxyCodeLine{103      \{}
+\DoxyCodeLine{104          \textcolor{keywordflow}{return} \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}}(-\/1, 1);}
+\DoxyCodeLine{105      \}}
+\DoxyCodeLine{106 \};}
+\DoxyCodeLine{107 }
+\DoxyCodeLine{108 \}}
+\DoxyCodeLine{109 }
+
+\end{DoxyCode}

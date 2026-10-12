@@ -1,0 +1,90 @@
+\hypertarget{Game__manager_8h_source}{}\doxysection{Game\+\_\+manager.\+h}
+\label{Game__manager_8h_source}\index{include/Game\_manager.h@{include/Game\_manager.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include <iostream>}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <array>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <chrono>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}GUI.h"{}}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Entity\_manager.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}SCT\_manager.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Building.h"{}}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}Player.h"{}}}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{13 \{}
+\DoxyCodeLine{14     }
+\DoxyCodeLine{16 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}}
+\DoxyCodeLine{17 \{}
+\DoxyCodeLine{18     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}* ms\_instance;}
+\DoxyCodeLine{19 }
+\DoxyCodeLine{20 \textcolor{keyword}{private}:}
+\DoxyCodeLine{21     \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{22     \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}\& operator=(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{23     \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}(\mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{24     \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}\& operator=(\mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{25     }
+\DoxyCodeLine{26     std::vector<Player> players; }
+\DoxyCodeLine{27     \textcolor{keywordtype}{int} local\_player\_ix = -\/1; }
+\DoxyCodeLine{28     }
+\DoxyCodeLine{29     \textcolor{keyword}{struct }game\_command \{}
+\DoxyCodeLine{30         std::string name;}
+\DoxyCodeLine{31         std::function<void()> action;}
+\DoxyCodeLine{32     \};}
+\DoxyCodeLine{33     std::array<game\_command, 5> gme\_commands; }
+\DoxyCodeLine{34     }
+\DoxyCodeLine{35     std::chrono::steady\_clock::time\_point last\_time;}
+\DoxyCodeLine{36     \textcolor{keywordtype}{float} delta\_time();}
+\DoxyCodeLine{37     \textcolor{keywordtype}{float} time\_till\_eog\_check = 2.0f;}
+\DoxyCodeLine{38     \textcolor{keywordtype}{float} final\_count\_down = 6.0f;}
+\DoxyCodeLine{39     \textcolor{keywordtype}{int} victor = -\/1;}
+\DoxyCodeLine{40     \textcolor{keywordtype}{bool} end\_of\_game = \textcolor{keyword}{false};}
+\DoxyCodeLine{41 \textcolor{keyword}{public}:}
+\DoxyCodeLine{42     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}* Instance();}
+\DoxyCodeLine{43     \textcolor{keyword}{static} \textcolor{keywordtype}{void} Release();}
+\DoxyCodeLine{44     }
+\DoxyCodeLine{46     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Game__manager_a40f8efc84b8b802bccfb025330524cf4}{Listen\_for\_command}}();}
+\DoxyCodeLine{47     \textcolor{keywordtype}{void} List\_player\_IDs();}
+\DoxyCodeLine{48     \textcolor{keywordtype}{void} List\_commands();}
+\DoxyCodeLine{49     }
+\DoxyCodeLine{51     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Game__manager_ad774c3fc8a405bc9dcb15c3da5db9a94}{Create\_local\_player}}();}
+\DoxyCodeLine{52     \textcolor{keywordtype}{void} Create\_computer\_player();}
+\DoxyCodeLine{53     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Game__manager_ad774c3fc8a405bc9dcb15c3da5db9a94}{Create\_local\_player}}(\textcolor{keywordtype}{int} R, \textcolor{keywordtype}{int} G, \textcolor{keywordtype}{int} B);}
+\DoxyCodeLine{54     \textcolor{keywordtype}{void} Create\_computer\_player(\textcolor{keywordtype}{int} R, \textcolor{keywordtype}{int} G, \textcolor{keywordtype}{int} B);}
+\DoxyCodeLine{55     \textcolor{keywordtype}{void} Award\_funds\_to\_player(\textcolor{keywordtype}{int} amt, \textcolor{keywordtype}{int} ix = -\/1);}
+\DoxyCodeLine{56     \textcolor{keywordtype}{void} Get\_any\_player\_funds(\textcolor{keywordtype}{int} ix);\textcolor{comment}{//not yet implemented}}
+\DoxyCodeLine{57     \textcolor{keywordtype}{int} Get\_local\_player\_funds();}
+\DoxyCodeLine{58     \textcolor{keywordtype}{bool} Check\_and\_pay\_any\_player(\textcolor{keywordtype}{int} cost, \textcolor{keywordtype}{int} ix = -\/1);}
+\DoxyCodeLine{59     }
+\DoxyCodeLine{60     \textcolor{keywordtype}{void} Start\_game();}
+\DoxyCodeLine{61     }
+\DoxyCodeLine{62     \textcolor{keywordtype}{int} get\_victor();}
+\DoxyCodeLine{63     }
+\DoxyCodeLine{64     \textcolor{keywordtype}{int} Get\_local\_player\_ix()}
+\DoxyCodeLine{65     \{}
+\DoxyCodeLine{66         \textcolor{keywordflow}{return} local\_player\_ix;}
+\DoxyCodeLine{67     \}}
+\DoxyCodeLine{68     }
+\DoxyCodeLine{70     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Game__manager_a3e27078fd5e855d190964a048cbd1139}{get\_any\_player\_technology}}(std::string tech\_name, std::weak\_ptr<Entity>\& currentPrimarty, \textcolor{keywordtype}{int} ix = -\/1);}
+\DoxyCodeLine{72     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Game__manager_a3e27078fd5e855d190964a048cbd1139}{get\_any\_player\_technology}}(std::string tech\_name, \textcolor{keywordtype}{int} ix = -\/1);}
+\DoxyCodeLine{74     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Game__manager_a93b8dbeeeebd6740d8fb8d1a65cbed40}{set\_any\_player\_technology}}(std::weak\_ptr<Entity>\& newPrimary, \textcolor{keywordtype}{int} ix = -\/1);}
+\DoxyCodeLine{75     }
+\DoxyCodeLine{77     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Game__manager_adce8a0e3c479771253a26a5f52cd6097}{get\_local\_player\_technology}}(std::string tech\_name, std::weak\_ptr<Entity>\& currentPrimarty);}
+\DoxyCodeLine{79     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Game__manager_adce8a0e3c479771253a26a5f52cd6097}{get\_local\_player\_technology}}(std::string tech\_name);}
+\DoxyCodeLine{81     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Game__manager_abff637a9101f6992ec1be90a75bfe30d}{set\_local\_player\_technology}}(std::weak\_ptr<Entity>\& newPrimary);}
+\DoxyCodeLine{82     }
+\DoxyCodeLine{83     \textcolor{keywordtype}{void} set\_player\_color(\textcolor{keywordtype}{int} R, \textcolor{keywordtype}{int} G, \textcolor{keywordtype}{int} B, \textcolor{keywordtype}{int} ix = -\/1);}
+\DoxyCodeLine{84     \textcolor{keywordtype}{void} get\_player\_color(\textcolor{keywordtype}{int}\& R, \textcolor{keywordtype}{int}\& G, \textcolor{keywordtype}{int}\& B, \textcolor{keywordtype}{int} ix = -\/1);}
+\DoxyCodeLine{85 }
+\DoxyCodeLine{86 \textcolor{keyword}{private}:}
+\DoxyCodeLine{87     \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\_manager}}();}
+\DoxyCodeLine{88     \mbox{\hyperlink{classrmn_1_1Game__manager}{\string~Game\_manager}}();}
+\DoxyCodeLine{89 }
+\DoxyCodeLine{90 \};}
+\DoxyCodeLine{91 }
+\DoxyCodeLine{92 \}}
+\DoxyCodeLine{93 }
+
+\end{DoxyCode}

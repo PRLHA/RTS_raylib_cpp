@@ -1,0 +1,58 @@
+\hypertarget{Navigation__manager_8h_source}{}\doxysection{Navigation\+\_\+manager.\+h}
+\label{Navigation__manager_8h_source}\index{include/Navigation\_manager.h@{include/Navigation\_manager.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include "{}Vect2.h"{}}}
+\DoxyCodeLine{3 \textcolor{comment}{//\#include "{}astar/Navigate.h"{} Nah fam, it ain't gonna work.}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}AStar.h"{}}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include "{}GridLoader.h"{}}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include <queue>}}
+\DoxyCodeLine{8 }
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include <iostream>} \textcolor{comment}{//debug only}}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{11 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{12 \{}
+\DoxyCodeLine{13 }
+\DoxyCodeLine{15 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}}
+\DoxyCodeLine{16 \{}
+\DoxyCodeLine{17     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}* ms\_instance;}
+\DoxyCodeLine{18 }
+\DoxyCodeLine{19 \textcolor{keyword}{private}:}
+\DoxyCodeLine{20     \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{21     \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}\& operator=(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{22     \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}(\mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{23     \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}\& operator=(\mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{24     }
+\DoxyCodeLine{25     \textcolor{keywordtype}{int}** map;}
+\DoxyCodeLine{26     \textcolor{keywordtype}{int} agentSize = 1;}
+\DoxyCodeLine{27     \textcolor{keywordtype}{bool} mapLoaded = \textcolor{keyword}{false};}
+\DoxyCodeLine{28     \textcolor{keywordtype}{int} w, k;}
+\DoxyCodeLine{29     \mbox{\hyperlink{classrmn_1_1AStar}{AStar}} navig8; }
+\DoxyCodeLine{30 }
+\DoxyCodeLine{31 \textcolor{keyword}{public}:}
+\DoxyCodeLine{32     \textcolor{keywordtype}{int}** get\_map(\textcolor{keywordtype}{int} \&\_w, \textcolor{keywordtype}{int} \&\_k);}
+\DoxyCodeLine{33     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}* Instance();}
+\DoxyCodeLine{34     \textcolor{keyword}{static} \textcolor{keywordtype}{void} Release();}
+\DoxyCodeLine{35     }
+\DoxyCodeLine{36     \textcolor{keywordtype}{void} set\_up\_navigation();}
+\DoxyCodeLine{37     \textcolor{keywordtype}{void} load\_file();}
+\DoxyCodeLine{39     std::vector<Vect2> \mbox{\hyperlink{classrmn_1_1Navigation__manager_a034826ef43edbddad054e30e8cd18693}{get\_path}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} from, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} to);}
+\DoxyCodeLine{41     std::queue<Vect2> \mbox{\hyperlink{classrmn_1_1Navigation__manager_ab3b512ed9c80c128dabc2eed4f5c733d}{get\_closest\_positions}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} start, \textcolor{keywordtype}{int} n);}
+\DoxyCodeLine{42     \textcolor{keywordtype}{bool} get\_is\_traversable(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos);}
+\DoxyCodeLine{43     \textcolor{comment}{//void }}
+\DoxyCodeLine{44     }
+\DoxyCodeLine{45     \textcolor{keywordtype}{void} print\_map();}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{47 \textcolor{keyword}{private}:}
+\DoxyCodeLine{48     \mbox{\hyperlink{classrmn_1_1Navigation__manager}{Navigation\_manager}}();}
+\DoxyCodeLine{49     \mbox{\hyperlink{classrmn_1_1Navigation__manager}{\string~Navigation\_manager}}();}
+\DoxyCodeLine{50     }
+\DoxyCodeLine{51     \textcolor{keywordtype}{int} aquireNum(\textcolor{keywordtype}{string} line);}
+\DoxyCodeLine{52     \textcolor{keywordtype}{int}** loadGridFromFile(\textcolor{keyword}{const} std::string \&filename, \textcolor{keywordtype}{int} \&w, \textcolor{keywordtype}{int} \&k);}
+\DoxyCodeLine{53 \};}
+\DoxyCodeLine{54 }
+\DoxyCodeLine{55 \}}
+
+\end{DoxyCode}

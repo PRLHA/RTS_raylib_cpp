@@ -1,0 +1,14 @@
+[
+    {
+        "name": "string1",
+        "draw_routine": 1,
+        "pAnim": ["string2", "string3"],
+        "sAnim": ["string4", "string5"]
+    },
+    {
+        "name": "stringA",
+        "draw_routine": 2,
+        "pAnim": ["stringB", "stringC"],
+        "sAnim": []
+    }
+]

@@ -1,0 +1,3 @@
+Poziom trudnosci wyszedl nieco za wysoki, aby ulatwic testowanie nalezy:
+wcisnac przycisk ~ (tylda) i wpisać more_funds, da to graczowi 10000 funduszy, co znacznie ułatwi grę
+(działa tylko w przypadku uruchamiania gry z terminala)

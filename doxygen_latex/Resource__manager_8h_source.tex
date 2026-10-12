@@ -1,0 +1,82 @@
+\hypertarget{Resource__manager_8h_source}{}\doxysection{Resource\+\_\+manager.\+h}
+\label{Resource__manager_8h_source}\index{include/Resource\_manager.h@{include/Resource\_manager.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include "{}raylib.h"{}}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include <unordered\_map>}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <string>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{9 \{}
+\DoxyCodeLine{10 }
+\DoxyCodeLine{11 \textcolor{keyword}{struct }\mbox{\hyperlink{structrmn_1_1AnimFrame}{AnimFrame}} \{}
+\DoxyCodeLine{12     std::string name;}
+\DoxyCodeLine{13     Rectangle source;}
+\DoxyCodeLine{14     Vector2 origin;}
+\DoxyCodeLine{15 \};}
+\DoxyCodeLine{16 }
+\DoxyCodeLine{17 \textcolor{keyword}{struct }\mbox{\hyperlink{structrmn_1_1Animation}{Animation}} \{}
+\DoxyCodeLine{18     \textcolor{keywordtype}{int} drawRoutine;}
+\DoxyCodeLine{19     std::vector<AnimFrame> primaryFrames;}
+\DoxyCodeLine{20     std::vector<AnimFrame> secondaryFrames;}
+\DoxyCodeLine{21 \};}
+\DoxyCodeLine{22 }
+\DoxyCodeLine{23 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}}
+\DoxyCodeLine{24 \{}
+\DoxyCodeLine{25     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}* ms\_instance;}
+\DoxyCodeLine{26     }
+\DoxyCodeLine{27 \textcolor{keyword}{private}:}
+\DoxyCodeLine{28     \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{29     \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}\& operator=(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{30     \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}(\mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{31     \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}\& operator=(\mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{32     }
+\DoxyCodeLine{33     Texture2D primaryAtlas;}
+\DoxyCodeLine{34     Texture2D secondaryAtlas;}
+\DoxyCodeLine{35     }
+\DoxyCodeLine{36     }
+\DoxyCodeLine{37     std::unordered\_map<std::string, Animation> animations;}
+\DoxyCodeLine{38     std::vector<rmn::AnimFrame> LoadAtlas(\textcolor{keyword}{const} std::string\& filePath,  Texture2D\& atlasTexture);}
+\DoxyCodeLine{39     \mbox{\hyperlink{structrmn_1_1AnimFrame}{AnimFrame}} PackToAnimFrame(std::string nameId, \textcolor{keywordtype}{int} originX, \textcolor{keywordtype}{int} originY, \textcolor{keywordtype}{int} positionX, \textcolor{keywordtype}{int} positionY, \textcolor{keywordtype}{int} sourceWidth, \textcolor{keywordtype}{int} sourceHeight);}
+\DoxyCodeLine{40     \textcolor{keywordtype}{void} ParseAnimsFile(\textcolor{keyword}{const} std::string\& animsFilePath);}
+\DoxyCodeLine{41     }
+\DoxyCodeLine{42     \textcolor{keywordtype}{void} AddFrame();}
+\DoxyCodeLine{43     }
+\DoxyCodeLine{44     \textcolor{keywordtype}{void} LoadUnitsJSONFile(\textcolor{keyword}{const} std::string\& filename);}
+\DoxyCodeLine{45     \textcolor{keywordtype}{void} LoadWeaponsJSONFile(\textcolor{keyword}{const} std::string\& filename);}
+\DoxyCodeLine{46     }
+\DoxyCodeLine{47 \textcolor{keyword}{public}:}
+\DoxyCodeLine{48     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}* Instance();}
+\DoxyCodeLine{49     \textcolor{keyword}{static} \textcolor{keywordtype}{void} Release();}
+\DoxyCodeLine{50     }
+\DoxyCodeLine{51     \textcolor{keyword}{struct }\mbox{\hyperlink{structrmn_1_1Resource__manager_1_1AnimData}{AnimData}} \{   \textcolor{comment}{//wiem ze mozna to lepiej zrobic, niz po prostu struktura publiczna ale to i tak}}
+\DoxyCodeLine{52                         \textcolor{comment}{//wywola sie tylko raz podczas dzialania programu}}
+\DoxyCodeLine{53         std::string name;}
+\DoxyCodeLine{54         \textcolor{keywordtype}{int} dRoutine;}
+\DoxyCodeLine{55         std::vector<std::string> primaryFrameNames;}
+\DoxyCodeLine{56         std::vector<std::string> secondaryFrameNames;}
+\DoxyCodeLine{57     \};}
+\DoxyCodeLine{58     }
+\DoxyCodeLine{59     std::vector<rmn::Resource\_manager::AnimData> parseAnimsJSONFile(\textcolor{keyword}{const} std::string\& filename);}
+\DoxyCodeLine{60     }
+\DoxyCodeLine{61     \textcolor{keywordtype}{void} LoadAndProcessAtlas(\textcolor{keyword}{const} std::string\& atlas1path, \textcolor{keyword}{const} std::string\& atlas2path, \textcolor{keyword}{const} std::string\& animsFilePath);}
+\DoxyCodeLine{62     \textcolor{keywordtype}{void} DebugDisplaySprite(\textcolor{keywordtype}{int} spriteIX);}
+\DoxyCodeLine{63     \textcolor{keywordtype}{void} DebugDisplayAnim(std::string animIX, \textcolor{keywordtype}{int} frameIX, \textcolor{keywordtype}{float} posX, \textcolor{keywordtype}{float} posY);}
+\DoxyCodeLine{64     }
+\DoxyCodeLine{66     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Resource__manager_a5e7fe862a08dc45c8c0ee3db55f37330}{GetBothAtlases}}(Texture2D\& \_primaryAtlas, Texture2D\& \_secondaryAtlas);}
+\DoxyCodeLine{68     std::unordered\_map<std::string, Animation> \mbox{\hyperlink{classrmn_1_1Resource__manager_ae5202def467a961f042c68cebc8e4903}{GetAnimationMap}}();}
+\DoxyCodeLine{69     }
+\DoxyCodeLine{71     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Resource__manager_a09268f361d64a2d16ea28ad705d21ad6}{LoadAndProcessSCTs}}(\textcolor{keyword}{const} std::string\& weaons\_file\_path, \textcolor{keyword}{const} std::string\& entities\_file\_path);}
+\DoxyCodeLine{72 \textcolor{keyword}{private}:}
+\DoxyCodeLine{73     \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\_manager}}();}
+\DoxyCodeLine{74     \mbox{\hyperlink{classrmn_1_1Resource__manager}{\string~Resource\_manager}}();}
+\DoxyCodeLine{75 }
+\DoxyCodeLine{76 \};}
+\DoxyCodeLine{77 }
+\DoxyCodeLine{78 \}}
+\DoxyCodeLine{79 }
+
+\end{DoxyCode}

@@ -1,0 +1,5 @@
+<map id="rmn::Building" name="rmn::Building">
+<area shape="rect" id="node1" title=" " alt="" coords="5,171,115,197"/>
+<area shape="rect" id="node2" href="$classrmn_1_1Entity.html" title="klasa wirtualna. Uogolnienie wszystkich bytow na mapie." alt="" coords="13,95,107,121"/>
+<area shape="rect" id="node3" href="$classrmn_1_1Vect2.html" title="wektor 2d" alt="" coords="14,5,106,32"/>
+</map>

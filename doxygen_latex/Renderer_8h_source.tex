@@ -1,0 +1,79 @@
+\hypertarget{Renderer_8h_source}{}\doxysection{Renderer.\+h}
+\label{Renderer_8h_source}\index{include/Renderer.h@{include/Renderer.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <unordered\_map>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include "{}raylib.h"{}}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}Beam.h"{}}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Vect2.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Entity\_manager.h"{}}}
+\DoxyCodeLine{9 \textcolor{preprocessor}{\#include "{}Resource\_manager.h"{}}}
+\DoxyCodeLine{10 \textcolor{preprocessor}{\#include "{}Draw\_Routines.h"{}}}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{13 \{}
+\DoxyCodeLine{14 }
+\DoxyCodeLine{16 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}}
+\DoxyCodeLine{17 \{}
+\DoxyCodeLine{18     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}* ms\_instance;}
+\DoxyCodeLine{19 }
+\DoxyCodeLine{20 \textcolor{keyword}{private}:}
+\DoxyCodeLine{21     \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{22     \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}\& operator=(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{23     \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}(\mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{24     \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}\& operator=(\mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{25     }
+\DoxyCodeLine{26     \textcolor{keywordtype}{int}** map;}
+\DoxyCodeLine{27     \textcolor{keywordtype}{int} cols;}
+\DoxyCodeLine{28     \textcolor{keywordtype}{int} rows;}
+\DoxyCodeLine{29     \textcolor{keywordtype}{int} tileWidth;}
+\DoxyCodeLine{30     std::string textureFloor = \textcolor{stringliteral}{"{}floor"{}};\textcolor{comment}{//na razie hardcode}}
+\DoxyCodeLine{31     std::string textureRock = \textcolor{stringliteral}{"{}rock"{}};}
+\DoxyCodeLine{32     Texture2D primaryAtlas;}
+\DoxyCodeLine{33     Texture2D secondaryAtlas;}
+\DoxyCodeLine{34     }
+\DoxyCodeLine{35     std::unordered\_map<std::string, Animation> animations;}
+\DoxyCodeLine{36     }
+\DoxyCodeLine{37     \textcolor{keywordtype}{bool} draw\_coords;}
+\DoxyCodeLine{38     }
+\DoxyCodeLine{39     std::vector<Beam*> active\_beams;}
+\DoxyCodeLine{40     std::vector<std::weak\_ptr<Entity>> active\_entities;}
+\DoxyCodeLine{41     }
+\DoxyCodeLine{49     \textcolor{keywordtype}{void} UniversalDrawAnimationFrame(std::string animation\_to\_draw, Vector2 position, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} direction, Color Tint = WHITE, \textcolor{keywordtype}{float} anim\_time = 0, \textcolor{keywordtype}{int} anim\_cond = 0);}
+\DoxyCodeLine{50 \textcolor{keyword}{public}:}
+\DoxyCodeLine{51     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}* Instance();}
+\DoxyCodeLine{52     \textcolor{keyword}{static} \textcolor{keywordtype}{void} Release();}
+\DoxyCodeLine{53     \textcolor{keywordtype}{void} Setup(\textcolor{keywordtype}{int} \_tileWidth = 32);}
+\DoxyCodeLine{54     \textcolor{keywordtype}{void} SetTileWidth(\textcolor{keywordtype}{int} \_tileWidth);}
+\DoxyCodeLine{55     \textcolor{keywordtype}{void} DrawEverything();}
+\DoxyCodeLine{56     }
+\DoxyCodeLine{58     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Renderer_a1f656d067b391f63a0422ac58e3e0a7b}{DrawGhost}}(std::string animation\_to\_draw, Vector2 position, \textcolor{keywordtype}{int} alpha);}
+\DoxyCodeLine{59     }
+\DoxyCodeLine{61     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Renderer_a78b033f21e7a297b1e71f2e14cfef9c1}{Conjure\_beam}}(\mbox{\hyperlink{classrmn_1_1Beam}{Beam}}* spawned\_beam\_ptr, Vector2 \_from, Vector2 \_to);}
+\DoxyCodeLine{63     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Renderer_a78b033f21e7a297b1e71f2e14cfef9c1}{Conjure\_beam}}(\mbox{\hyperlink{classrmn_1_1Beam}{Beam}}* spawned\_beam\_ptr, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \_from, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \_to);}
+\DoxyCodeLine{64     }
+\DoxyCodeLine{66     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Renderer_a74c112db355e699d994a4fb371a86f2b}{Set\_draw\_coords}}(\textcolor{keywordtype}{bool} var);}
+\DoxyCodeLine{68     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Renderer_a74c112db355e699d994a4fb371a86f2b}{Set\_draw\_coords}}();}
+\DoxyCodeLine{69     }
+\DoxyCodeLine{71     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Renderer_a6773a2f9c35473b314fef66013aad354}{AddNewEntityToDrawList}}(std::weak\_ptr<Entity> new\_entity);}
+\DoxyCodeLine{72     }
+\DoxyCodeLine{73     \textcolor{keywordtype}{int} GetTileWidth()}
+\DoxyCodeLine{74     \{}
+\DoxyCodeLine{75         \textcolor{keywordflow}{return} tileWidth;}
+\DoxyCodeLine{76     \}}
+\DoxyCodeLine{77 \textcolor{keyword}{private}:}
+\DoxyCodeLine{78     \textcolor{keywordtype}{void} DrawBackground();}
+\DoxyCodeLine{79     \textcolor{keywordtype}{void} DrawUnits();}
+\DoxyCodeLine{80     \textcolor{keywordtype}{void} DrawBeams();}
+\DoxyCodeLine{81     \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}}();}
+\DoxyCodeLine{82     \mbox{\hyperlink{classrmn_1_1Renderer}{\string~Renderer}}();}
+\DoxyCodeLine{83 }
+\DoxyCodeLine{84 \};}
+\DoxyCodeLine{85 }
+\DoxyCodeLine{86 \}}
+\DoxyCodeLine{87 }
+
+\end{DoxyCode}

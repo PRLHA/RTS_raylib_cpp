@@ -1,0 +1,119 @@
+\hypertarget{classrmn_1_1GUI}{}\doxysection{rmn\+::GUI Class Reference}
+\label{classrmn_1_1GUI}\index{rmn::GUI@{rmn::GUI}}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a090bf8b551584722a63f58ce75578d76}\label{classrmn_1_1GUI_a090bf8b551584722a63f58ce75578d76}} 
+void {\bfseries update\+\_\+gui} ()
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg zczytuje inputy i klikniecia \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a8280ca8252288e51c776c7ad6263e87a}\label{classrmn_1_1GUI_a8280ca8252288e51c776c7ad6263e87a}} 
+void {\bfseries Setup} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a9e0b1e1042d4ddc83e795e86737ac658}\label{classrmn_1_1GUI_a9e0b1e1042d4ddc83e795e86737ac658}} 
+void {\bfseries Request\+\_\+spawn\+\_\+desired\+\_\+bulding} (Vector2 position)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_aa4e55ced8b5c552e862c296c31f5fd5e}\label{classrmn_1_1GUI_aa4e55ced8b5c552e862c296c31f5fd5e}} 
+void {\bfseries Enter\+\_\+building\+\_\+mode} (std\+::string building\+\_\+to\+\_\+construct)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a377baad729932ebadb09184e7257a215}\label{classrmn_1_1GUI_a377baad729932ebadb09184e7257a215}} 
+void {\bfseries Exit\+\_\+building\+\_\+mode} (bool construct\+\_\+building=false, Vector2 position=Vector2\{0, 0\})
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_af06d1177d40aa60c5628ab6891ac5b28}\label{classrmn_1_1GUI_af06d1177d40aa60c5628ab6891ac5b28}} 
+bool {\bfseries startup\+\_\+gui} (int \&R, int \&G, int \&B, bool \&Dropdown\+Box012\+Edit\+Mode, int \&Dropdown\+Box012\+Active)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg gui wyswietlane przed rozpoczeciem gry \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a3e948a31a6214fe4337856d9e18db81e}\label{classrmn_1_1GUI_a3e948a31a6214fe4337856d9e18db81e}} 
+bool {\bfseries eog\+\_\+gui} (bool is\+\_\+victor)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg gui wyswietlane zwyciestwie/porazce \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a19f0c03302c79e9762665f441e43c6e2}\label{classrmn_1_1GUI_a19f0c03302c79e9762665f441e43c6e2}} 
+void {\bfseries Print\+\_\+prompt} (std\+::string)
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a4cc6b980a31b0a553cadb7eae5da2200}\label{classrmn_1_1GUI_a4cc6b980a31b0a553cadb7eae5da2200}} 
+static \mbox{\hyperlink{classrmn_1_1GUI}{GUI}} $\ast$ {\bfseries Instance} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_aa062fd9f9c2d4500409c98337d7b51c1}\label{classrmn_1_1GUI_aa062fd9f9c2d4500409c98337d7b51c1}} 
+static void {\bfseries Release} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_ac6229dfcdd9fd7479631dd62d032c3aa}\label{classrmn_1_1GUI_ac6229dfcdd9fd7479631dd62d032c3aa}} 
+std\+::string {\bfseries desired\+\_\+building\+\_\+type} = \char`\"{}\char`\"{}
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_ae8e46272de76c85b4a4668a22becf5bf}\label{classrmn_1_1GUI_ae8e46272de76c85b4a4668a22becf5bf}} 
+void {\bfseries On\+Left\+Click} (Vector2 position)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_aef3a6e4c7288d936b03cfb89cfc76645}\label{classrmn_1_1GUI_aef3a6e4c7288d936b03cfb89cfc76645}} 
+void {\bfseries On\+Left\+Double\+Click} (Vector2 position)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a7568a572bb159a19c694c9a55e12cb8e}\label{classrmn_1_1GUI_a7568a572bb159a19c694c9a55e12cb8e}} 
+void {\bfseries On\+Right\+Click} (Vector2 position)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a36a2d4d7bfb3643cf94bb07d92735f7b}\label{classrmn_1_1GUI_a36a2d4d7bfb3643cf94bb07d92735f7b}} 
+void {\bfseries On\+Right\+Double\+Click} (Vector2 position)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a48fa56a145575e8ef11f67fa9ddb6503}\label{classrmn_1_1GUI_a48fa56a145575e8ef11f67fa9ddb6503}} 
+void {\bfseries On\+Drag} (Vector2 start, Vector2 end)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a78fe53bcd4fdbfd44a75d13f4954f56d}\label{classrmn_1_1GUI_a78fe53bcd4fdbfd44a75d13f4954f56d}} 
+void {\bfseries On\+Drag\+Completed} (Vector2 start, Vector2 end)
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a633ef4f4501e26a871fe489e4a5eb2b8}\label{classrmn_1_1GUI_a633ef4f4501e26a871fe489e4a5eb2b8}} 
+bool {\bfseries Draw\+HUD} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a97e563868bbee622fffacadfdbecd2f1}\label{classrmn_1_1GUI_a97e563868bbee622fffacadfdbecd2f1}} 
+void {\bfseries Process\+\_\+building\+\_\+mode} (Vector2 position)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a85a51613c0f4269bd1775500ccd4d533}\label{classrmn_1_1GUI_a85a51613c0f4269bd1775500ccd4d533}} 
+double {\bfseries Left\+Click\+Start}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_af3d202837bc398b624c9292a6987f0fc}\label{classrmn_1_1GUI_af3d202837bc398b624c9292a6987f0fc}} 
+double {\bfseries Left\+Double\+Click\+Start}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a5c9bad8c2fc47918f512c218bc32aad5}\label{classrmn_1_1GUI_a5c9bad8c2fc47918f512c218bc32aad5}} 
+double {\bfseries Right\+Click\+Start}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a5c4bc4d724f6d6052e4510bf7e6b31d1}\label{classrmn_1_1GUI_a5c4bc4d724f6d6052e4510bf7e6b31d1}} 
+double {\bfseries Right\+Double\+Click\+Start}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a43f5bf98f9c20c59c12b12882e7f6ec7}\label{classrmn_1_1GUI_a43f5bf98f9c20c59c12b12882e7f6ec7}} 
+bool {\bfseries dragging}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_aa821b899f150b78769e1845aa9ded0eb}\label{classrmn_1_1GUI_aa821b899f150b78769e1845aa9ded0eb}} 
+bool {\bfseries Left\+Click\+Detected}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a2cbcbfe5ffd2cac1226dd4b35dcb4df8}\label{classrmn_1_1GUI_a2cbcbfe5ffd2cac1226dd4b35dcb4df8}} 
+bool {\bfseries Right\+Click\+Detected}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a5a57ba448510082dd53a0aefc331f42e}\label{classrmn_1_1GUI_a5a57ba448510082dd53a0aefc331f42e}} 
+Vector2 {\bfseries start\+Drag\+Position}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_aabd2d2faa4be661a623af38fe41caedc}\label{classrmn_1_1GUI_aabd2d2faa4be661a623af38fe41caedc}} 
+bool {\bfseries is\+\_\+in\+\_\+building\+\_\+mode} = false
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a27de0c66de356ed2bf586d998c5be02b}\label{classrmn_1_1GUI_a27de0c66de356ed2bf586d998c5be02b}} 
+std\+::string {\bfseries desired\+\_\+building\+\_\+anim}
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a24a337266152ed89021b602b61449104}\label{classrmn_1_1GUI_a24a337266152ed89021b602b61449104}} 
+const double {\bfseries click\+Threshold} = 0.\+25
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a22e80b95f380633060a3dd6ca7cf96ba}\label{classrmn_1_1GUI_a22e80b95f380633060a3dd6ca7cf96ba}} 
+const double {\bfseries double\+Click\+Threshold} = 0.\+5
+\item 
+\mbox{\Hypertarget{classrmn_1_1GUI_a5315d9facee0450bbd249c435cc1a461}\label{classrmn_1_1GUI_a5315d9facee0450bbd249c435cc1a461}} 
+const float {\bfseries drag\+Threshold} = 5.\+0f
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/GUI.\+h\item 
+include/GUI.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,5 @@
+<map id="rmn::Flying_unit" name="rmn::Flying_unit">
+<area shape="rect" id="node1" title=" " alt="" coords="5,155,133,181"/>
+<area shape="rect" id="node2" href="$classrmn_1_1Unit.html" title="klasa jednostek. Wszystko co jezdzi/chodzi po mapie" alt="" coords="28,80,111,107"/>
+<area shape="rect" id="node3" href="$classrmn_1_1Entity.html" title="klasa wirtualna. Uogolnienie wszystkich bytow na mapie." alt="" coords="22,5,117,32"/>
+</map>

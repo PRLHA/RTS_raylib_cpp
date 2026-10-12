@@ -1,0 +1,120 @@
+\hypertarget{classrmn_1_1AStar}{}\doxysection{rmn\+::AStar Class Reference}
+\label{classrmn_1_1AStar}\index{rmn::AStar@{rmn::AStar}}
+
+
+Ta klasa zawiera algorytm astar.  
+
+
+
+
+{\ttfamily \#include $<$AStar.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1AStar_aa8fb800f0db83989ae76c1f4a58ecaf2}\label{classrmn_1_1AStar_aa8fb800f0db83989ae76c1f4a58ecaf2}} 
+{\bfseries AStar} (int $\ast$$\ast$terrain, int width, int height)
+\item 
+void \mbox{\hyperlink{classrmn_1_1AStar_a8bfcba64b99136ee36afde9945dc902d}{set\+\_\+map}} (int $\ast$$\ast$\+\_\+terrain, int \+\_\+width, int \+\_\+height)
+\begin{DoxyCompactList}\small\item\em ustawia mape na ktorej rozgrywa sie gra \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1AStar_a73f98b12c942a5c9a7baeaade7dc761b}\label{classrmn_1_1AStar_a73f98b12c942a5c9a7baeaade7dc761b}} 
+const int $\ast$$\ast$ {\bfseries get\+\_\+map} (int \&w, int \&h)
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} $>$ \mbox{\hyperlink{classrmn_1_1AStar_ad59fcfe521bf02588f9e828c44a0accb}{Find\+Path}} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} from, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} to, const std\+::vector$<$ int $>$ \&traversable)
+\begin{DoxyCompactList}\small\item\em pobiera sciezke od jednej do drogiej pozycji \end{DoxyCompactList}\item 
+std\+::queue$<$ \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} $>$ \mbox{\hyperlink{classrmn_1_1AStar_a309bb3f9ac0413c3e68b5f8c0454185d}{Find\+Closest\+Traversable\+Positions}} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} start, int n, const std\+::vector$<$ int $>$ \&traversable)
+\begin{DoxyCompactList}\small\item\em pobiera kolejke bliskich siebie pozycji \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classrmn_1_1AStar_a31b927f3d38cabc711fbe8a795d064ff}{Is\+Pos\+Traversable}} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} position, const std\+::vector$<$ int $>$ \&traversable)
+\begin{DoxyCompactList}\small\item\em czy mozna przejechac po tym \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Ta klasa zawiera algorytm astar. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classrmn_1_1AStar_a309bb3f9ac0413c3e68b5f8c0454185d}\label{classrmn_1_1AStar_a309bb3f9ac0413c3e68b5f8c0454185d}} 
+\index{rmn::AStar@{rmn::AStar}!FindClosestTraversablePositions@{FindClosestTraversablePositions}}
+\index{FindClosestTraversablePositions@{FindClosestTraversablePositions}!rmn::AStar@{rmn::AStar}}
+\doxysubsubsection{\texorpdfstring{FindClosestTraversablePositions()}{FindClosestTraversablePositions()}}
+{\footnotesize\ttfamily std\+::queue$<$ \mbox{\hyperlink{classrmn_1_1Vect2}{rmn\+::\+Vect2}} $>$ rmn\+::\+AStar\+::\+Find\+Closest\+Traversable\+Positions (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}}}]{start,  }\item[{int}]{n,  }\item[{const std\+::vector$<$ int $>$ \&}]{traversable }\end{DoxyParamCaption})}
+
+
+
+pobiera kolejke bliskich siebie pozycji 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start} & srodek zbioru pozycji \\
+\hline
+{\em n} & ile pozycji pobrac \\
+\hline
+{\em traversable} & zbior pol po ktorych mozna sie poruszac \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+kolejka ze zbiorem pozycji 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classrmn_1_1AStar_ad59fcfe521bf02588f9e828c44a0accb}\label{classrmn_1_1AStar_ad59fcfe521bf02588f9e828c44a0accb}} 
+\index{rmn::AStar@{rmn::AStar}!FindPath@{FindPath}}
+\index{FindPath@{FindPath}!rmn::AStar@{rmn::AStar}}
+\doxysubsubsection{\texorpdfstring{FindPath()}{FindPath()}}
+{\footnotesize\ttfamily std\+::vector$<$ \mbox{\hyperlink{classrmn_1_1Vect2}{rmn\+::\+Vect2}} $>$ rmn\+::\+AStar\+::\+Find\+Path (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classrmn_1_1Vect2}{rmn\+::\+Vect2}}}]{from,  }\item[{\mbox{\hyperlink{classrmn_1_1Vect2}{rmn\+::\+Vect2}}}]{to,  }\item[{const std\+::vector$<$ int $>$ \&}]{traversable }\end{DoxyParamCaption})}
+
+
+
+pobiera sciezke od jednej do drogiej pozycji 
+
+
+\begin{DoxyParams}{Parameters}
+{\em from} & pozycja startowa \\
+\hline
+{\em to} & pozycja koncowa \\
+\hline
+{\em traversable} & zbior pol po ktorych mozna sie poruszac \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+wektor pozycji tworzacych scierzke 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classrmn_1_1AStar_a31b927f3d38cabc711fbe8a795d064ff}\label{classrmn_1_1AStar_a31b927f3d38cabc711fbe8a795d064ff}} 
+\index{rmn::AStar@{rmn::AStar}!IsPosTraversable@{IsPosTraversable}}
+\index{IsPosTraversable@{IsPosTraversable}!rmn::AStar@{rmn::AStar}}
+\doxysubsubsection{\texorpdfstring{IsPosTraversable()}{IsPosTraversable()}}
+{\footnotesize\ttfamily bool rmn\+::\+AStar\+::\+Is\+Pos\+Traversable (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}}}]{position,  }\item[{const std\+::vector$<$ int $>$ \&}]{traversable }\end{DoxyParamCaption})}
+
+
+
+czy mozna przejechac po tym 
+
+
+\begin{DoxyParams}{Parameters}
+{\em position} & pozycja node\textquotesingle{}a \\
+\hline
+{\em traversable} & zbior pol po ktorych mozna sie poruszac \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classrmn_1_1AStar_a8bfcba64b99136ee36afde9945dc902d}\label{classrmn_1_1AStar_a8bfcba64b99136ee36afde9945dc902d}} 
+\index{rmn::AStar@{rmn::AStar}!set\_map@{set\_map}}
+\index{set\_map@{set\_map}!rmn::AStar@{rmn::AStar}}
+\doxysubsubsection{\texorpdfstring{set\_map()}{set\_map()}}
+{\footnotesize\ttfamily void rmn\+::\+AStar\+::set\+\_\+map (\begin{DoxyParamCaption}\item[{int $\ast$$\ast$}]{\+\_\+terrain,  }\item[{int}]{\+\_\+width,  }\item[{int}]{\+\_\+height }\end{DoxyParamCaption})}
+
+
+
+ustawia mape na ktorej rozgrywa sie gra 
+
+
+\begin{DoxyParams}{Parameters}
+{\em \+\_\+terrain} & 2d tablica int, bedaca reprezentacja tekstowa/liczbowa swiata gry \\
+\hline
+{\em \+\_\+width} & szerokosc mapy \\
+\hline
+{\em \+\_\+height} & wyskosc mapy \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/AStar.\+h\item 
+include/AStar.\+cpp\end{DoxyCompactItemize}

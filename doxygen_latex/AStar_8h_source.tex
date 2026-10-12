@@ -1,0 +1,59 @@
+\hypertarget{AStar_8h_source}{}\doxysection{AStar.\+h}
+\label{AStar_8h_source}\index{include/AStar.h@{include/AStar.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include "{}Vect2.h"{}}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include <vector>}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <queue>}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include <set>}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include <unordered\_set>}}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8 }
+\DoxyCodeLine{9 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{10 \{}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{13 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1AStar}{AStar}} \{}
+\DoxyCodeLine{14 \textcolor{keyword}{private}:}
+\DoxyCodeLine{15     \textcolor{keywordtype}{int}** terrain;}
+\DoxyCodeLine{16     \textcolor{keywordtype}{int} width;}
+\DoxyCodeLine{17     \textcolor{keywordtype}{int} height;}
+\DoxyCodeLine{18     std::unordered\_set<int> traversableSet;}
+\DoxyCodeLine{19 }
+\DoxyCodeLine{20     \textcolor{keyword}{struct }Node \{}
+\DoxyCodeLine{21         \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} position;}
+\DoxyCodeLine{22         \textcolor{keywordtype}{float} gCost;}
+\DoxyCodeLine{23         \textcolor{keywordtype}{float} hCost;}
+\DoxyCodeLine{24         \textcolor{keywordtype}{float} fCost;}
+\DoxyCodeLine{25         Node* parent;}
+\DoxyCodeLine{26 }
+\DoxyCodeLine{27         Node(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, \textcolor{keywordtype}{float} g, \textcolor{keywordtype}{float} h, Node* par)}
+\DoxyCodeLine{28             : position(pos), gCost(g), hCost(h), fCost(g + h), parent(par) \{\}}
+\DoxyCodeLine{29     \};}
+\DoxyCodeLine{30 }
+\DoxyCodeLine{31     \textcolor{keyword}{struct }CompareNode \{}
+\DoxyCodeLine{32         \textcolor{keywordtype}{bool} operator()(Node* a, Node* b) \{}
+\DoxyCodeLine{33             \textcolor{keywordflow}{return} a-\/>fCost > b-\/>fCost;}
+\DoxyCodeLine{34         \}}
+\DoxyCodeLine{35     \};}
+\DoxyCodeLine{36 }
+\DoxyCodeLine{37 }
+\DoxyCodeLine{38     std::vector<Vect2> GetNeighbors(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} position);}
+\DoxyCodeLine{39     \textcolor{keywordtype}{bool} IsTraversable(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} position);}
+\DoxyCodeLine{40     \textcolor{keywordtype}{float} H\_cost\_calc(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} a, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} b);}
+\DoxyCodeLine{41 \textcolor{keyword}{public}:}
+\DoxyCodeLine{42     \mbox{\hyperlink{classrmn_1_1AStar}{AStar}}(\textcolor{keywordtype}{int}** terrain, \textcolor{keywordtype}{int} width, \textcolor{keywordtype}{int} height);}
+\DoxyCodeLine{43     \mbox{\hyperlink{classrmn_1_1AStar}{AStar}}();}
+\DoxyCodeLine{44     }
+\DoxyCodeLine{49     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1AStar_a8bfcba64b99136ee36afde9945dc902d}{set\_map}}(\textcolor{keywordtype}{int}** \_terrain, \textcolor{keywordtype}{int} \_width, \textcolor{keywordtype}{int} \_height);}
+\DoxyCodeLine{50     \textcolor{keyword}{const} \textcolor{keywordtype}{int}** get\_map(\textcolor{keywordtype}{int} \&w, \textcolor{keywordtype}{int} \&h);}
+\DoxyCodeLine{51 }
+\DoxyCodeLine{57     std::vector<Vect2> \mbox{\hyperlink{classrmn_1_1AStar_ad59fcfe521bf02588f9e828c44a0accb}{FindPath}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} from, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} to, \textcolor{keyword}{const} std::vector<int>\& traversable);}
+\DoxyCodeLine{58     }
+\DoxyCodeLine{64     std::queue<Vect2> \mbox{\hyperlink{classrmn_1_1AStar_a309bb3f9ac0413c3e68b5f8c0454185d}{FindClosestTraversablePositions}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} start, \textcolor{keywordtype}{int} n, \textcolor{keyword}{const} std::vector<int>\& traversable);}
+\DoxyCodeLine{65     }
+\DoxyCodeLine{69     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1AStar_a31b927f3d38cabc711fbe8a795d064ff}{IsPosTraversable}}(\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} position, \textcolor{keyword}{const} std::vector<int>\& traversable);}
+\DoxyCodeLine{70 \};}
+\DoxyCodeLine{71 \}}
+
+\end{DoxyCode}

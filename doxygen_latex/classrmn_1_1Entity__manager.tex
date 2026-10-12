@@ -1,0 +1,147 @@
+\hypertarget{classrmn_1_1Entity__manager}{}\doxysection{rmn\+::Entity\+\_\+manager Class Reference}
+\label{classrmn_1_1Entity__manager}\index{rmn::Entity\_manager@{rmn::Entity\_manager}}
+
+
+tworzy, usowa i aktualizuje jednostki  
+
+
+
+
+{\ttfamily \#include $<$Entity\+\_\+manager.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a39be2739733ec570dcd36013d04c3812}\label{classrmn_1_1Entity__manager_a39be2739733ec570dcd36013d04c3812}} 
+void {\bfseries Update} ()
+\begin{DoxyCompactList}\small\item\em wywolaj \mbox{\hyperlink{classrmn_1_1Entity_af03f4401dae80c2da580e40d54e0b573}{Entity\+::update}} dla kazdego \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} w alive\+\_\+entities i rozpatrz martwe jednostki \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a9a6466520ab97a457b4cc2230306e6e1}\label{classrmn_1_1Entity__manager_a9a6466520ab97a457b4cc2230306e6e1}} 
+bool {\bfseries Damage\+\_\+entity} (int entity\+\_\+ix, int damage)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_ace1602cb3bf7fc1b6c9602d173834800}\label{classrmn_1_1Entity__manager_ace1602cb3bf7fc1b6c9602d173834800}} 
+void {\bfseries Damage\+\_\+entities\+\_\+in\+\_\+area} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, int damage, float range=1.\+0f)
+\begin{DoxyCompactList}\small\item\em uszkadza entities bedace w alive\+\_\+entities o wartosc damage w zasiegu r od pos \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_adc0becc97c59f1cad406b18abd12942e}\label{classrmn_1_1Entity__manager_adc0becc97c59f1cad406b18abd12942e}} 
+void {\bfseries Damage\+\_\+allied\+\_\+in\+\_\+area} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, int damage, float range, int owner)
+\begin{DoxyCompactList}\small\item\em uszkadza entities bedace w alive\+\_\+entities o wartosc damage w zasiegu r od pos, majace przynaleznosc do gracza owner \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_ad0159fefd37ebf7de4487a98055cc965}\label{classrmn_1_1Entity__manager_ad0159fefd37ebf7de4487a98055cc965}} 
+bool {\bfseries Destroy\+\_\+entity} (\mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $\ast$entity\+\_\+ptr)
+\begin{DoxyCompactList}\small\item\em stara metoda, nie uzywac \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a36c8957e11ff94be236afbf81bd07d7d}\label{classrmn_1_1Entity__manager_a36c8957e11ff94be236afbf81bd07d7d}} 
+void {\bfseries Increment\+\_\+entities\+\_\+to\+\_\+kill} ()
+\begin{DoxyCompactList}\small\item\em zasygnalizuj ze do rozpatrzenia beda martwe jednostki \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classrmn_1_1Entity__manager_a6657a189d300f59762e45440a3ff8de3}{Spawn\+\_\+entity}} (\mbox{\hyperlink{classrmn_1_1Entity}{Entity}} \&spawned\+\_\+entity\+\_\+ptr, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \+\_\+pos, int \+\_\+owner\+\_\+id=1)
+\begin{DoxyCompactList}\small\item\em tworzy nowa \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} i dodaje ja do alive\+\_\+entities \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a8801576b49481cda48466f6bdd0b60da}\label{classrmn_1_1Entity__manager_a8801576b49481cda48466f6bdd0b60da}} 
+bool {\bfseries pass\+\_\+orders} (\mbox{\hyperlink{classrmn_1_1Order}{Order}} passed\+\_\+order)
+\begin{DoxyCompactList}\small\item\em kazda jednostka z selected\+\_\+entities otrzyma rozkaz passed\+\_\+order \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a9cb09e5384398ebf9e875a3ab3de2821}\label{classrmn_1_1Entity__manager_a9cb09e5384398ebf9e875a3ab3de2821}} 
+bool {\bfseries Select\+\_\+entities} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, int \+\_\+owner\+\_\+id=1, float range=1.\+0f)
+\begin{DoxyCompactList}\small\item\em skasuje wektor selected\+\_\+entities i zastapi go wektorem 1 elementowym \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_abf46f8189b69c1704b19d4cca9256c02}\label{classrmn_1_1Entity__manager_abf46f8189b69c1704b19d4cca9256c02}} 
+bool {\bfseries Select\+\_\+entities} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos\+\_\+a, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos\+\_\+b, int \+\_\+owner\+\_\+id=1)
+\begin{DoxyCompactList}\small\item\em skasuje wektor selected\+\_\+entities i zastapi go wektorem jednostek pomiedzy pos\+\_\+a i pos\+\_\+b \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a245d301c8b4b25930005978ea6937daa}\label{classrmn_1_1Entity__manager_a245d301c8b4b25930005978ea6937daa}} 
+bool {\bfseries Select\+\_\+entities} (int ix)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_aea35a5f3a3d50ae3092b2274047dc64c}\label{classrmn_1_1Entity__manager_aea35a5f3a3d50ae3092b2274047dc64c}} 
+void {\bfseries Deselect\+\_\+all} ()
+\item 
+void \mbox{\hyperlink{classrmn_1_1Entity__manager_a7d03fec5b489ba4cd58e28d9ff8b47c8}{Signal\+\_\+primary\+\_\+tech\+\_\+lost}} (int tech\+\_\+owner, std\+::string tech\+\_\+name)
+\begin{DoxyCompactList}\small\item\em sygnalizuje ze technologia zostala stracona \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a934f9fd738f822874304b18a2aa4f978}\label{classrmn_1_1Entity__manager_a934f9fd738f822874304b18a2aa4f978}} 
+void {\bfseries Reselect\+\_\+primary\+\_\+tech} ()
+\begin{DoxyCompactList}\small\item\em jesli w tym Update wywolano Signal\+\_\+primary\+\_\+tech\+\_\+lost, sprawdzi, czy gracze maja technologie zdolna zastapic stracona \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a40670596fcc250a068319e8e3f065180}\label{classrmn_1_1Entity__manager_a40670596fcc250a068319e8e3f065180}} 
+std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}} $>$ {\bfseries Get\+\_\+closest\+\_\+entity} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, float range=1.\+0f) const
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a260c56332e26eb3f14f81e6d2889052d}\label{classrmn_1_1Entity__manager_a260c56332e26eb3f14f81e6d2889052d}} 
+std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}} $>$ {\bfseries Get\+\_\+closest\+\_\+entity\+\_\+of\+\_\+type} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, float range=1.\+0f, int ent\+\_\+type=1) const
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_afadff1b5d2968a6d37ce4eaa106a7290}\label{classrmn_1_1Entity__manager_afadff1b5d2968a6d37ce4eaa106a7290}} 
+std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}} $>$ {\bfseries Get\+\_\+closest\+\_\+allied\+\_\+entity\+\_\+of\+\_\+type} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, float range=1.\+0f, int owner=0, int ent\+\_\+type=1) const
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a8732916d7beb27ad70451daa1cf62002}\label{classrmn_1_1Entity__manager_a8732916d7beb27ad70451daa1cf62002}} 
+std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}} $>$ {\bfseries Get\+\_\+closest\+\_\+enemy\+\_\+entity} (\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} pos, float range=1.\+0f, int owner=0) const
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a0822fac481706416f47cea73a2b56eb3}\label{classrmn_1_1Entity__manager_a0822fac481706416f47cea73a2b56eb3}} 
+std\+::string {\bfseries display\+\_\+all\+\_\+alive\+\_\+entities} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a16ec173b69989ad4aad0cc15351550de}\label{classrmn_1_1Entity__manager_a16ec173b69989ad4aad0cc15351550de}} 
+std\+::string {\bfseries display\+\_\+selected\+\_\+entities} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_ae9f791f57745cb5c5ab7674c9ff39106}\label{classrmn_1_1Entity__manager_ae9f791f57745cb5c5ab7674c9ff39106}} 
+float {\bfseries delta\+\_\+time} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a35dbe062155779db968837e33f3766d9}\label{classrmn_1_1Entity__manager_a35dbe062155779db968837e33f3766d9}} 
+void {\bfseries draw\+\_\+entities} (Texture2D texture, int side)
+\begin{DoxyCompactList}\small\item\em stara funkcja -\/ nie uzywac \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_ae1a0c4cf3017caaa92d002d4c09fb15a}\label{classrmn_1_1Entity__manager_ae1a0c4cf3017caaa92d002d4c09fb15a}} 
+void {\bfseries draw\+\_\+entities} (Texture2D texture\+\_\+tanks, Texture2D texture\+\_\+buildings, int side)
+\begin{DoxyCompactList}\small\item\em stara funkcja -\/ nie uzywac \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a532d477ffe180019281b1e0e3a0f63f8}\label{classrmn_1_1Entity__manager_a532d477ffe180019281b1e0e3a0f63f8}} 
+void {\bfseries draw\+\_\+entities} (Texture2D texture\+\_\+tanks, Texture2D texture\+\_\+buildings, Texture2D texture\+\_\+buildingsB, Texture2D texture\+\_\+buildingsC, int side)
+\begin{DoxyCompactList}\small\item\em stara funkcja -\/ nie uzywac \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a72c9d150e869cec8483caf35a901aa1d}\label{classrmn_1_1Entity__manager_a72c9d150e869cec8483caf35a901aa1d}} 
+void {\bfseries Spawn\+\_\+wave\+\_\+and\+\_\+attack} (int ix)
+\begin{DoxyCompactList}\small\item\em tymczasowe rozwiazanie, do usuniecia w przyszlasci tworzy fale wrogow i karze im atakowac baze gracza \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_ad7a80e05c0eb963e6b82caf02cf79fc6}\label{classrmn_1_1Entity__manager_ad7a80e05c0eb963e6b82caf02cf79fc6}} 
+void {\bfseries set\+\_\+difficulty} (int diff)
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a8eddbe771086d53421052d1d781b66c3}\label{classrmn_1_1Entity__manager_a8eddbe771086d53421052d1d781b66c3}} 
+static \mbox{\hyperlink{classrmn_1_1Entity__manager}{Entity\+\_\+manager}} $\ast$ {\bfseries Instance} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a51f820330c28259082f2d3d254996e70}\label{classrmn_1_1Entity__manager_a51f820330c28259082f2d3d254996e70}} 
+static void {\bfseries Release} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+tworzy, usowa i aktualizuje jednostki 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a7d03fec5b489ba4cd58e28d9ff8b47c8}\label{classrmn_1_1Entity__manager_a7d03fec5b489ba4cd58e28d9ff8b47c8}} 
+\index{rmn::Entity\_manager@{rmn::Entity\_manager}!Signal\_primary\_tech\_lost@{Signal\_primary\_tech\_lost}}
+\index{Signal\_primary\_tech\_lost@{Signal\_primary\_tech\_lost}!rmn::Entity\_manager@{rmn::Entity\_manager}}
+\doxysubsubsection{\texorpdfstring{Signal\_primary\_tech\_lost()}{Signal\_primary\_tech\_lost()}}
+{\footnotesize\ttfamily void rmn\+::\+Entity\+\_\+manager\+::\+Signal\+\_\+primary\+\_\+tech\+\_\+lost (\begin{DoxyParamCaption}\item[{int}]{tech\+\_\+owner,  }\item[{std\+::string}]{tech\+\_\+name }\end{DoxyParamCaption})}
+
+
+
+sygnalizuje ze technologia zostala stracona 
+
+
+\begin{DoxyParams}{Parameters}
+{\em tech\+\_\+owner} & kto stracil technologie \\
+\hline
+{\em tech\+\_\+name} & jaka technologia zostala stracona \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classrmn_1_1Entity__manager_a6657a189d300f59762e45440a3ff8de3}\label{classrmn_1_1Entity__manager_a6657a189d300f59762e45440a3ff8de3}} 
+\index{rmn::Entity\_manager@{rmn::Entity\_manager}!Spawn\_entity@{Spawn\_entity}}
+\index{Spawn\_entity@{Spawn\_entity}!rmn::Entity\_manager@{rmn::Entity\_manager}}
+\doxysubsubsection{\texorpdfstring{Spawn\_entity()}{Spawn\_entity()}}
+{\footnotesize\ttfamily void rmn\+::\+Entity\+\_\+manager\+::\+Spawn\+\_\+entity (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classrmn_1_1Entity}{rmn\+::\+Entity}} \&}]{spawned\+\_\+entity\+\_\+ptr,  }\item[{\mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}}}]{\+\_\+pos,  }\item[{int}]{\+\_\+owner\+\_\+id = {\ttfamily 1} }\end{DoxyParamCaption})}
+
+
+
+tworzy nowa \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} i dodaje ja do alive\+\_\+entities 
+
+
+\begin{DoxyParams}{Parameters}
+{\em spawned\+\_\+entity\+\_\+ptr} & Referencja do \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} ktorej kopia zostanie utworzona \\
+\hline
+{\em \+\_\+pos} & gdzie umiescic kopie \\
+\hline
+{\em \+\_\+owner\+\_\+id} & przynaleznosc \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/Entity\+\_\+manager.\+h\item 
+include/Entity\+\_\+manager.\+cpp\end{DoxyCompactItemize}

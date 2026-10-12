@@ -1,0 +1,59 @@
+[
+    {
+        "weapon_name": "light_machine_gun",
+        "damage": 5.0,
+        "range": 2.0,
+        "rel_time": 0.5,
+        "beam_variant": 3,
+        "KOMENTAZ_PROGRAMISTY": "beam 0=RED 1=GREEN 2=BLUE 3=GOLD"
+    },
+    {
+        "weapon_name": "flamer",
+        "damage": 15.0,
+        "range": 1.5,
+        "rel_time": 0.1,
+        "beam_variant": 0
+    },
+    {
+        "weapon_name": "heavy_machine_gun",
+        "damage": 15.0,
+        "range": 3.0,
+        "rel_time": 0.9,
+        "beam_variant": 3
+    },
+    {
+        "weapon_name": "gauss",
+        "damage": 30.0,
+        "range": 3.5,
+        "rel_time": 0.9,
+        "beam_variant": 2
+    },
+    {
+        "weapon_name": "bofors_40mm",
+        "damage": 25.0,
+        "range": 5.0,
+        "rel_time": 1.5,
+        "beam_variant": 1
+    },
+    {
+        "weapon_name": "cannon_90mm",
+        "damage": 50.0,
+        "range": 5.0,
+        "rel_time": 6.0,
+        "beam_variant": 0
+    },
+    {
+        "weapon_name": "cannon_120mm",
+        "damage": 105.0,
+        "range": 6.0,
+        "rel_time": 12.0,
+        "beam_variant": 2
+    },
+    {
+        "weapon_name": "howitzer_155mm",
+        "damage": 110.0,
+        "range": 13.0,
+        "rel_time": 12.0,
+        "beam_variant": 2
+    }
+]

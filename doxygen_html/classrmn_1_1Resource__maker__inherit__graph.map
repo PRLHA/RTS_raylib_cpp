@@ -1,0 +1,5 @@
+<map id="rmn::Resource_maker" name="rmn::Resource_maker">
+<area shape="rect" id="node1" title="budynek ktory co kilka sekund przyznaje wlascicielowi fundusze" alt="" coords="5,155,169,181"/>
+<area shape="rect" id="node2" href="$classrmn_1_1Building.html" title=" " alt="" coords="33,80,142,107"/>
+<area shape="rect" id="node3" href="$classrmn_1_1Entity.html" title="klasa wirtualna. Uogolnienie wszystkich bytow na mapie." alt="" coords="40,5,135,32"/>
+</map>

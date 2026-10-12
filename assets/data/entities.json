@@ -1,0 +1,140 @@
+[
+    {
+        "name": "rifleman",
+        "type": 1,
+        "max_hp": 10,
+        "my_anim": "rifle",
+        "weapon_name": "light_machine_gun",
+        "speed": 1.5,
+        "tech_req": "barracks",
+        "price_per": 10
+    },
+    {
+        "name": "flame_trooper",
+        "type": 1,
+        "max_hp": 15,
+        "my_anim": "flam",
+        "weapon_name": "flamer",
+        "speed": 1.6,
+        "tech_req": "barracks",
+        "price_per": 15
+    },
+    {
+        "name": "ranger",
+        "type": 1,
+        "max_hp": 20,
+        "my_anim": "rngr",
+        "weapon_name": "heavy_machine_gun",
+        "speed": 1.8,
+        "tech_req": "barracks",
+        "price_per": 25
+    },
+    {
+        "name": "exoskeleton",
+        "type": 1,
+        "max_hp": 55,
+        "my_anim": "exo",
+        "weapon_name": "gauss",
+        "speed": 1.6,
+        "tech_req": "barracks",
+        "price_per": 50
+    },
+    {
+        "name": "supply_truck",
+        "type": 3,
+        "max_hp": 30,
+        "my_anim": "sply",
+        "weapon_name": "light_machine_gun",
+        "speed": 3.3,
+        "tech_req": "factory",
+        "price_per": 85
+    },
+    {
+        "name": "light_tank",
+        "type": 1,
+        "max_hp": 100,
+        "my_anim": "l_tank",
+        "weapon_name": "cannon_90mm",
+        "speed": 3.0,
+        "tech_req": "factory",
+        "price_per": 50
+    },
+    {
+        "name": "heavy_tank",
+        "type": 1,
+        "max_hp": 310,
+        "my_anim": "h_tank",
+        "weapon_name": "cannon_120mm",
+        "speed": 2.6,
+        "tech_req": "factory",
+        "price_per": 150
+    },
+    {
+        "name": "mech",
+        "type": 1,
+        "max_hp": 120,
+        "my_anim": "mech",
+        "weapon_name": "bofors_40mm",
+        "speed": 3.7,
+        "tech_req": "factory",
+        "price_per": 60
+    },
+    {
+        "name": "artillery",
+        "type": 7,
+        "max_hp": 20,
+        "my_anim": "arty",
+        "weapon_name": "howitzer_155mm",
+        "speed": 3.0,
+        "tech_req": "factory",
+        "price_per": 75
+    },
+    {
+        "name": "helicopter",
+        "type": 5,
+        "max_hp": 100,
+        "my_anim": "helo",
+        "weapon_name": "bofors_40mm",
+        "speed": 4.0,
+        "tech_req": "airfield",
+        "price_per": 200
+    },
+    {
+        "name": "barracks",
+        "type": 0,
+        "max_hp": 200,
+        "my_anim": "rax",
+        "tech_req": "constructor",
+        "price_per": 50
+    },
+    {
+        "name": "factory",
+        "type": 0,
+        "max_hp": 300,
+        "my_anim": "fctry",
+        "tech_req": "barracks",
+        "price_per": 250
+    },
+    {
+        "name": "airfield",
+        "type": 0,
+        "max_hp": 200,
+        "my_anim": "afld",
+        "tech_req": "barracks",
+        "price_per": 300
+    },
+    {
+        "name": "pumpjack",
+        "type": 4,
+        "max_hp": 200,
+        "my_anim": "pjack",       
+        "tech_req": "constructor",
+        "price_per": 200
+    },
+    {
+        "name": "constructor",
+        "type": 0,
+        "max_hp": 500,
+        "my_anim": "mcv"
+    }
+]

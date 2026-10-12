@@ -1,0 +1,117 @@
+[
+    {
+        "name": "anim1",
+        "draw_routine": 1,
+        "pAnim": ["tile000", "tile001", "tile002", "tile003"],
+        "sAnim": []
+    },
+    {
+        "name": "anim2",
+        "draw_routine": 2,
+        "pAnim": ["tile004", "tile005", "tile006", "tile007"],
+        "sAnim": []
+    },
+    {
+        "name": "floor",
+        "draw_routine": 0,
+        "pAnim": ["tile017"],
+        "sAnim": []
+    },
+    {
+        "name": "rock",
+        "draw_routine": 0,
+        "pAnim": ["blockage"],
+        "sAnim": []
+    },
+    {
+        "name": "l_tank",
+        "draw_routine": 3,
+        "pAnim": ["tile000", "tile001", "tile002", "tile003"],
+        "sAnim": ["tile000", "tile001", "tile002", "tile003"]
+    },
+    {
+        "name": "mech",
+        "draw_routine": 3,
+        "pAnim": ["tile004", "tile005", "tile006", "tile007"],
+        "sAnim": ["tile004", "tile005", "tile006", "tile007"]
+    },
+    {
+        "name": "rifle",
+        "draw_routine": 3,
+        "pAnim": ["tile048", "tile049"],
+        "sAnim": ["tile048", "tile049"]
+    },
+    {
+        "name": "rax",
+        "draw_routine": 2,
+        "pAnim": ["tile022"],
+        "sAnim": ["tile022"]
+    },
+    {
+        "name": "mcv",
+        "draw_routine": 2,
+        "pAnim": ["constructor"],
+        "sAnim": ["tile043"]
+    },
+    {
+        "name": "rngr",
+        "draw_routine": 3,
+        "pAnim": ["tile024", "tile025"],
+        "sAnim": ["tile024", "tile025"]
+    },
+    {
+        "name": "sply",
+        "draw_routine": 3,
+        "pAnim": ["tile027", "tile028", "tile029", "tile030"],
+        "sAnim": ["tile027", "tile028", "tile029", "tile030"]
+    },
+    {
+        "name": "helo",
+        "draw_routine": 6,
+        "pAnim": ["tile012", "tile013", "tile014", "tile015"],
+        "sAnim": ["tile012", "tile013", "tile014", "tile015"]
+    },
+    {
+        "name": "pjack",
+        "draw_routine": 6,
+        "pAnim": ["tile018", "tile019", "tile020", "tile021"],
+        "sAnim": ["tile018", "tile019", "tile020", "tile021"]
+    },
+    {
+        "name": "fctry",
+        "draw_routine": 2,
+        "pAnim": ["tile026"],
+        "sAnim": ["tile026"]
+    },
+    {
+        "name": "afld",
+        "draw_routine": 5,
+        "pAnim": ["tile040", "tile041"],
+        "sAnim": ["tile040", "tile041"]
+    },
+    {
+        "name": "arty",
+        "draw_routine": 4,
+        "pAnim": ["tile057", "tile058", "tile059", "tile060", "tile061"],
+        "sAnim": ["tile057", "tile058", "tile059", "tile060", "tile061"]
+    },
+    {
+        "name": "h_tank",
+        "draw_routine": 3,
+        "pAnim": ["tile052", "tile053", "tile054", "tile055"],
+        "sAnim": ["tile052", "tile053", "tile054", "tile055"]
+    },
+    {
+        "name": "exo",
+        "draw_routine": 3,
+        "pAnim": ["tile050", "tile051"],
+        "sAnim": ["tile050", "tile051"]
+    },
+    {
+        "name": "flam",
+        "draw_routine": 3,
+        "pAnim": ["tile045", "tile046"],
+        "sAnim": ["tile045", "tile046"]
+    }
+]
+

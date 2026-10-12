@@ -1,0 +1,62 @@
+\hypertarget{classrmn_1_1Renderer}{}\doxysection{rmn\+::Renderer Class Reference}
+\label{classrmn_1_1Renderer}\index{rmn::Renderer@{rmn::Renderer}}
+
+
+rysuje wszystkie jednostki  
+
+
+
+
+{\ttfamily \#include $<$Renderer.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a334299606c915fdfb5b28c5893b9bfb6}\label{classrmn_1_1Renderer_a334299606c915fdfb5b28c5893b9bfb6}} 
+void {\bfseries Setup} (int \+\_\+tile\+Width=32)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a25869d541c8d97a77b2c95ae643e72a7}\label{classrmn_1_1Renderer_a25869d541c8d97a77b2c95ae643e72a7}} 
+void {\bfseries Set\+Tile\+Width} (int \+\_\+tile\+Width)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a93c344581dae8be029226ec494403e53}\label{classrmn_1_1Renderer_a93c344581dae8be029226ec494403e53}} 
+void {\bfseries Draw\+Everything} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a1f656d067b391f63a0422ac58e3e0a7b}\label{classrmn_1_1Renderer_a1f656d067b391f63a0422ac58e3e0a7b}} 
+void {\bfseries Draw\+Ghost} (std\+::string animation\+\_\+to\+\_\+draw, Vector2 position, int alpha)
+\begin{DoxyCompactList}\small\item\em rysuje polprzezroczysta klatka animacji \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a78b033f21e7a297b1e71f2e14cfef9c1}\label{classrmn_1_1Renderer_a78b033f21e7a297b1e71f2e14cfef9c1}} 
+void {\bfseries Conjure\+\_\+beam} (\mbox{\hyperlink{classrmn_1_1Beam}{Beam}} $\ast$spawned\+\_\+beam\+\_\+ptr, Vector2 \+\_\+from, Vector2 \+\_\+to)
+\begin{DoxyCompactList}\small\item\em tworzy kopie promienia od jednej do drogiej pozycji liczonych w koordynatach ekranu \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a1385e95b643aec66faa78b94f29ab7ca}\label{classrmn_1_1Renderer_a1385e95b643aec66faa78b94f29ab7ca}} 
+void {\bfseries Conjure\+\_\+beam} (\mbox{\hyperlink{classrmn_1_1Beam}{Beam}} $\ast$spawned\+\_\+beam\+\_\+ptr, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \+\_\+from, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \+\_\+to)
+\begin{DoxyCompactList}\small\item\em tworzy kopie promienia od jednej do drogiej pozycji liczonych w koordynatach swiata gry \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a6b256ba1727b5371470c77326526ec84}\label{classrmn_1_1Renderer_a6b256ba1727b5371470c77326526ec84}} 
+void {\bfseries Set\+\_\+draw\+\_\+coords} (bool var)
+\begin{DoxyCompactList}\small\item\em wlacza i wylacza wyswietlanie koordynatow terenu \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a74c112db355e699d994a4fb371a86f2b}\label{classrmn_1_1Renderer_a74c112db355e699d994a4fb371a86f2b}} 
+void {\bfseries Set\+\_\+draw\+\_\+coords} ()
+\begin{DoxyCompactList}\small\item\em wlacza i wylacza wyswietlanie koordynatow terenu \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a6773a2f9c35473b314fef66013aad354}\label{classrmn_1_1Renderer_a6773a2f9c35473b314fef66013aad354}} 
+void {\bfseries Add\+New\+Entity\+To\+Draw\+List} (std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ new\+\_\+entity)
+\begin{DoxyCompactList}\small\item\em dodaje \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} do rysowanych \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_ab4d7cb9d2647c8399d40258cd2379b1d}\label{classrmn_1_1Renderer_ab4d7cb9d2647c8399d40258cd2379b1d}} 
+int {\bfseries Get\+Tile\+Width} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_a7ffd1878ea9846a8a6ac6f42b4ed202a}\label{classrmn_1_1Renderer_a7ffd1878ea9846a8a6ac6f42b4ed202a}} 
+static \mbox{\hyperlink{classrmn_1_1Renderer}{Renderer}} $\ast$ {\bfseries Instance} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Renderer_aa61e82dbfd749501c73d9cb65027d14e}\label{classrmn_1_1Renderer_aa61e82dbfd749501c73d9cb65027d14e}} 
+static void {\bfseries Release} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+rysuje wszystkie jednostki 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/Renderer.\+h\item 
+include/Renderer.\+cpp\end{DoxyCompactItemize}

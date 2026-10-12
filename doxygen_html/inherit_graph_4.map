@@ -1,0 +1,9 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classrmn_1_1Entity.html" title="klasa wirtualna. Uogolnienie wszystkich bytow na mapie." alt="" coords="5,56,100,83"/>
+<area shape="rect" id="node2" href="$classrmn_1_1Building.html" title=" " alt="" coords="148,19,257,45"/>
+<area shape="rect" id="node4" href="$classrmn_1_1Unit.html" title="klasa jednostek. Wszystko co jezdzi/chodzi po mapie" alt="" coords="161,81,244,108"/>
+<area shape="rect" id="node3" href="$classrmn_1_1Resource__maker.html" title="budynek ktory co kilka sekund przyznaje wlascicielowi fundusze" alt="" coords="305,5,469,32"/>
+<area shape="rect" id="node5" href="$classrmn_1_1Deployable__unit.html" title="jednostka ktora potrzebuje chwili aby sie rozstawic i rozpoczac ostrzal" alt="" coords="306,56,469,83"/>
+<area shape="rect" id="node6" href="$classrmn_1_1Flying__unit.html" title=" " alt="" coords="323,107,451,133"/>
+<area shape="rect" id="node7" href="$classrmn_1_1Supply__unit.html" title="jednostka zdolna naprawiac inne" alt="" coords="321,157,453,184"/>
+</map>

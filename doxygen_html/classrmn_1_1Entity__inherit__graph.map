@@ -1,0 +1,9 @@
+<map id="rmn::Entity" name="rmn::Entity">
+<area shape="rect" id="node1" title="klasa wirtualna. Uogolnienie wszystkich bytow na mapie." alt="" coords="219,5,313,32"/>
+<area shape="rect" id="node2" href="$classrmn_1_1Building.html" title=" " alt="" coords="151,80,261,107"/>
+<area shape="rect" id="node4" href="$classrmn_1_1Unit.html" title="klasa jednostek. Wszystko co jezdzi/chodzi po mapie" alt="" coords="318,80,401,107"/>
+<area shape="rect" id="node3" href="$classrmn_1_1Resource__maker.html" title="budynek ktory co kilka sekund przyznaje wlascicielowi fundusze" alt="" coords="5,155,169,181"/>
+<area shape="rect" id="node5" href="$classrmn_1_1Deployable__unit.html" title="jednostka ktora potrzebuje chwili aby sie rozstawic i rozpoczac ostrzal" alt="" coords="194,155,357,181"/>
+<area shape="rect" id="node6" href="$classrmn_1_1Flying__unit.html" title=" " alt="" coords="381,155,509,181"/>
+<area shape="rect" id="node7" href="$classrmn_1_1Supply__unit.html" title="jednostka zdolna naprawiac inne" alt="" coords="533,155,665,181"/>
+</map>

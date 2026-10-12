@@ -1,0 +1,39 @@
+\hypertarget{Order_8h_source}{}\doxysection{Order.\+h}
+\label{Order_8h_source}\index{include/Order.h@{include/Order.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 }
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}Vect2.h"{}}}
+\DoxyCodeLine{5 }
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}Entity\_fwd.h"{}}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Entity.h"{}} \textcolor{comment}{//long live the spaghetti}}
+\DoxyCodeLine{8 }
+\DoxyCodeLine{9 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{10 \{}
+\DoxyCodeLine{11 }
+\DoxyCodeLine{12 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Order}{Order}}}
+\DoxyCodeLine{13 \{}
+\DoxyCodeLine{14 \textcolor{keyword}{public}:}
+\DoxyCodeLine{15     \mbox{\hyperlink{classrmn_1_1Order}{Order}}();}
+\DoxyCodeLine{16     \mbox{\hyperlink{classrmn_1_1Order}{\string~Order}}();}
+\DoxyCodeLine{17     }
+\DoxyCodeLine{18     \textcolor{keyword}{enum} ORDER\_TYPE}
+\DoxyCodeLine{19     \{}
+\DoxyCodeLine{20         MOVE, ATTACK, A\_MOVE, HALT, NO\_ORDERS}
+\DoxyCodeLine{21     \};}
+\DoxyCodeLine{22     }
+\DoxyCodeLine{23     \mbox{\hyperlink{classrmn_1_1Order}{Order}}(ORDER\_TYPE \_type, \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} \_pos, std::weak\_ptr<Entity> \_target);}
+\DoxyCodeLine{24     }
+\DoxyCodeLine{25     ORDER\_TYPE type;}
+\DoxyCodeLine{26     }
+\DoxyCodeLine{27     \mbox{\hyperlink{classrmn_1_1Vect2}{Vect2}} position;}
+\DoxyCodeLine{28     std::weak\_ptr<Entity> target;}
+\DoxyCodeLine{29     \textcolor{keywordtype}{int} additional\_info;}
+\DoxyCodeLine{30 \};}
+\DoxyCodeLine{31 }
+\DoxyCodeLine{32 \}}
+\DoxyCodeLine{33 }
+
+\end{DoxyCode}

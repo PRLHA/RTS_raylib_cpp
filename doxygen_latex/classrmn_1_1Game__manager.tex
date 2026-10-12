@@ -1,0 +1,98 @@
+\hypertarget{classrmn_1_1Game__manager}{}\doxysection{rmn\+::Game\+\_\+manager Class Reference}
+\label{classrmn_1_1Game__manager}\index{rmn::Game\_manager@{rmn::Game\_manager}}
+
+
+de facto wraper dla \mbox{\hyperlink{classrmn_1_1Player}{Player}}  
+
+
+
+
+{\ttfamily \#include $<$Game\+\_\+manager.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a40f8efc84b8b802bccfb025330524cf4}\label{classrmn_1_1Game__manager_a40f8efc84b8b802bccfb025330524cf4}} 
+void {\bfseries Listen\+\_\+for\+\_\+command} ()
+\begin{DoxyCompactList}\small\item\em zaczyna nasluchiwac komend z wejscia standardowego \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a6838aabf88e8095631aa6090090f02ea}\label{classrmn_1_1Game__manager_a6838aabf88e8095631aa6090090f02ea}} 
+void {\bfseries List\+\_\+player\+\_\+\+IDs} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a6b42a93e53a1cee665ad3133b1149380}\label{classrmn_1_1Game__manager_a6b42a93e53a1cee665ad3133b1149380}} 
+void {\bfseries List\+\_\+commands} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_ad774c3fc8a405bc9dcb15c3da5db9a94}\label{classrmn_1_1Game__manager_ad774c3fc8a405bc9dcb15c3da5db9a94}} 
+void {\bfseries Create\+\_\+local\+\_\+player} ()
+\begin{DoxyCompactList}\small\item\em tworzy gracza i zapisuje jego ix \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_ac0081f21a289d482b95b128489041e26}\label{classrmn_1_1Game__manager_ac0081f21a289d482b95b128489041e26}} 
+void {\bfseries Create\+\_\+computer\+\_\+player} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_ae919899a4863a9cf66ebea8394229398}\label{classrmn_1_1Game__manager_ae919899a4863a9cf66ebea8394229398}} 
+void {\bfseries Create\+\_\+local\+\_\+player} (int R, int G, int B)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a7aec41d7ae00819bb92b079a92bdc541}\label{classrmn_1_1Game__manager_a7aec41d7ae00819bb92b079a92bdc541}} 
+void {\bfseries Create\+\_\+computer\+\_\+player} (int R, int G, int B)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a64bade4b7e0b05807ebd0a4a093ecb36}\label{classrmn_1_1Game__manager_a64bade4b7e0b05807ebd0a4a093ecb36}} 
+void {\bfseries Award\+\_\+funds\+\_\+to\+\_\+player} (int amt, int ix=-\/1)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a56b2aea2fd423dd50d9653f28ded7a4e}\label{classrmn_1_1Game__manager_a56b2aea2fd423dd50d9653f28ded7a4e}} 
+void {\bfseries Get\+\_\+any\+\_\+player\+\_\+funds} (int ix)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a4ebc496311bfe5324a2935420c602d56}\label{classrmn_1_1Game__manager_a4ebc496311bfe5324a2935420c602d56}} 
+int {\bfseries Get\+\_\+local\+\_\+player\+\_\+funds} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_aa401a8511b16e480b6a7b99679ea5729}\label{classrmn_1_1Game__manager_aa401a8511b16e480b6a7b99679ea5729}} 
+bool {\bfseries Check\+\_\+and\+\_\+pay\+\_\+any\+\_\+player} (int cost, int ix=-\/1)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_ad84ead68c8657161e34df0ba6db0f0e0}\label{classrmn_1_1Game__manager_ad84ead68c8657161e34df0ba6db0f0e0}} 
+void {\bfseries Start\+\_\+game} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a51005d9787ca8aa1dcfd822240deb56c}\label{classrmn_1_1Game__manager_a51005d9787ca8aa1dcfd822240deb56c}} 
+int {\bfseries get\+\_\+victor} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a3826a458ebdaba79c33571b74c3fbf18}\label{classrmn_1_1Game__manager_a3826a458ebdaba79c33571b74c3fbf18}} 
+int {\bfseries Get\+\_\+local\+\_\+player\+\_\+ix} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a3e27078fd5e855d190964a048cbd1139}\label{classrmn_1_1Game__manager_a3e27078fd5e855d190964a048cbd1139}} 
+bool {\bfseries get\+\_\+any\+\_\+player\+\_\+technology} (std\+::string tech\+\_\+name, std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ \&current\+Primarty, int ix=-\/1)
+\begin{DoxyCompactList}\small\item\em sprawdza czy gracz ma dana technologie i zwraca przez referencje wskaznik na nia \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_af50a1d2fa474ab8d01f7a3f17dffd49e}\label{classrmn_1_1Game__manager_af50a1d2fa474ab8d01f7a3f17dffd49e}} 
+bool {\bfseries get\+\_\+any\+\_\+player\+\_\+technology} (std\+::string tech\+\_\+name, int ix=-\/1)
+\begin{DoxyCompactList}\small\item\em sprawdza czy gracz ma dana technologie \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a93b8dbeeeebd6740d8fb8d1a65cbed40}\label{classrmn_1_1Game__manager_a93b8dbeeeebd6740d8fb8d1a65cbed40}} 
+void {\bfseries set\+\_\+any\+\_\+player\+\_\+technology} (std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ \&new\+Primary, int ix=-\/1)
+\begin{DoxyCompactList}\small\item\em daje graczowi technologie \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_adce8a0e3c479771253a26a5f52cd6097}\label{classrmn_1_1Game__manager_adce8a0e3c479771253a26a5f52cd6097}} 
+bool {\bfseries get\+\_\+local\+\_\+player\+\_\+technology} (std\+::string tech\+\_\+name, std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ \&current\+Primarty)
+\begin{DoxyCompactList}\small\item\em sprawdza czy gracz lokalny ma dana technologie i zwraca przez referencje wskaznik na nia \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a6910bda006f00259b37917130b9d4ec4}\label{classrmn_1_1Game__manager_a6910bda006f00259b37917130b9d4ec4}} 
+bool {\bfseries get\+\_\+local\+\_\+player\+\_\+technology} (std\+::string tech\+\_\+name)
+\begin{DoxyCompactList}\small\item\em sprawdza czy gracz lokalny ma dana technologie \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_abff637a9101f6992ec1be90a75bfe30d}\label{classrmn_1_1Game__manager_abff637a9101f6992ec1be90a75bfe30d}} 
+void {\bfseries set\+\_\+local\+\_\+player\+\_\+technology} (std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ \&new\+Primary)
+\begin{DoxyCompactList}\small\item\em daje graczowi lokalnemu technologie \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_abd6c44c5c4a7ed081f60a766e7757662}\label{classrmn_1_1Game__manager_abd6c44c5c4a7ed081f60a766e7757662}} 
+void {\bfseries set\+\_\+player\+\_\+color} (int R, int G, int B, int ix=-\/1)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a2ea1200ec2d988d21919b475366d3206}\label{classrmn_1_1Game__manager_a2ea1200ec2d988d21919b475366d3206}} 
+void {\bfseries get\+\_\+player\+\_\+color} (int \&R, int \&G, int \&B, int ix=-\/1)
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_abadf691624de6bbd967b7a0fc0e2a10f}\label{classrmn_1_1Game__manager_abadf691624de6bbd967b7a0fc0e2a10f}} 
+static \mbox{\hyperlink{classrmn_1_1Game__manager}{Game\+\_\+manager}} $\ast$ {\bfseries Instance} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Game__manager_a8f2f025c857c22ceff1121e98c0b73e0}\label{classrmn_1_1Game__manager_a8f2f025c857c22ceff1121e98c0b73e0}} 
+static void {\bfseries Release} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+de facto wraper dla \mbox{\hyperlink{classrmn_1_1Player}{Player}} 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/Game\+\_\+manager.\+h\item 
+include/Game\+\_\+manager.\+cpp\end{DoxyCompactItemize}

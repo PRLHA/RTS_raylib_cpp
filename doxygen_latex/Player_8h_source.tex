@@ -1,0 +1,59 @@
+\hypertarget{Player_8h_source}{}\doxysection{Player.\+h}
+\label{Player_8h_source}\index{include/Player.h@{include/Player.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include "{}Building.h"{}}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include <memory>}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include <unordered\_map>}}
+\DoxyCodeLine{5 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{6 \{}
+\DoxyCodeLine{7 }
+\DoxyCodeLine{8 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1Player}{Player}}}
+\DoxyCodeLine{9 \{}
+\DoxyCodeLine{10 \textcolor{keyword}{public}:}
+\DoxyCodeLine{11     \textcolor{comment}{//static Player* LocalPlayerInstance;//This needs to change Game manager should remember local player}}
+\DoxyCodeLine{12     \mbox{\hyperlink{classrmn_1_1Player}{Player}}();}
+\DoxyCodeLine{13     \mbox{\hyperlink{classrmn_1_1Player}{Player}}(\textcolor{keywordtype}{bool} \_is\_local);}
+\DoxyCodeLine{14     \mbox{\hyperlink{classrmn_1_1Player}{Player}}(\textcolor{keywordtype}{bool} \_is\_local, \textcolor{keywordtype}{int} \_id);}
+\DoxyCodeLine{15     \mbox{\hyperlink{classrmn_1_1Player}{\string~Player}}();}
+\DoxyCodeLine{16     \textcolor{keywordtype}{void} addFunds(\textcolor{keywordtype}{int} funds\_added);}
+\DoxyCodeLine{17     \textcolor{keywordtype}{void} setFunds(\textcolor{keywordtype}{int} new\_funds);}
+\DoxyCodeLine{18     }
+\DoxyCodeLine{20     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Player_a7512aa0f9f28113d96873b3e82170606}{CheckAndPayCost}}(\textcolor{keywordtype}{int} cost);}
+\DoxyCodeLine{21     \textcolor{keywordtype}{int} getFunds();}
+\DoxyCodeLine{22     \textcolor{keywordtype}{int} getId();}
+\DoxyCodeLine{23     }
+\DoxyCodeLine{24     }
+\DoxyCodeLine{26     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Player_a2a3f348f0f57593182e77a622e8b448d}{get\_technology}}(std::string tech\_name, std::weak\_ptr<Entity>\& currentPrimarty);}
+\DoxyCodeLine{28     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1Player_a2a3f348f0f57593182e77a622e8b448d}{get\_technology}}(std::string tech\_name);}
+\DoxyCodeLine{30     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1Player_a19ef9ea0ee4229973b0df21a8194ef98}{set\_technology}}(std::weak\_ptr<Entity>\& newPrimary);}
+\DoxyCodeLine{31     \textcolor{keywordtype}{void} set\_color(\textcolor{keywordtype}{int} R, \textcolor{keywordtype}{int} G, \textcolor{keywordtype}{int} B)}
+\DoxyCodeLine{32     \{}
+\DoxyCodeLine{33         clrRed = R;}
+\DoxyCodeLine{34         clrGreen = G;}
+\DoxyCodeLine{35         clrBlue = B;}
+\DoxyCodeLine{36     \}}
+\DoxyCodeLine{37     }
+\DoxyCodeLine{38     \textcolor{keywordtype}{void} get\_color(\textcolor{keywordtype}{int}\& R, \textcolor{keywordtype}{int}\& G, \textcolor{keywordtype}{int}\& B)}
+\DoxyCodeLine{39     \{}
+\DoxyCodeLine{40         R = clrRed;}
+\DoxyCodeLine{41         G = clrGreen;}
+\DoxyCodeLine{42         B = clrBlue;}
+\DoxyCodeLine{43     \}}
+\DoxyCodeLine{44 \textcolor{keyword}{private}:}
+\DoxyCodeLine{45     \textcolor{keyword}{static} \textcolor{keywordtype}{int} amt\_of\_players;}
+\DoxyCodeLine{46     \textcolor{keywordtype}{int} player\_id;}
+\DoxyCodeLine{47     \textcolor{keywordtype}{int} funds;}
+\DoxyCodeLine{48     \textcolor{keywordtype}{bool} is\_local\_player;}
+\DoxyCodeLine{49     }
+\DoxyCodeLine{50     \textcolor{keywordtype}{int} clrRed = 255;}
+\DoxyCodeLine{51     \textcolor{keywordtype}{int} clrGreen = 255;}
+\DoxyCodeLine{52     \textcolor{keywordtype}{int} clrBlue = 255;}
+\DoxyCodeLine{53     std::unordered\_map<std::string, std::weak\_ptr<Entity>> technology;}
+\DoxyCodeLine{54 \};}
+\DoxyCodeLine{55 }
+\DoxyCodeLine{56 \}}
+\DoxyCodeLine{57 }
+
+\end{DoxyCode}

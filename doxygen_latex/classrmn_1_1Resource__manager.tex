@@ -1,0 +1,46 @@
+\hypertarget{classrmn_1_1Resource__manager}{}\doxysection{rmn\+::Resource\+\_\+manager Class Reference}
+\label{classrmn_1_1Resource__manager}\index{rmn::Resource\_manager@{rmn::Resource\_manager}}
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structrmn_1_1Resource__manager_1_1AnimData}{Anim\+Data}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_a1d991a7356499d678a7b35e63ce6d630}\label{classrmn_1_1Resource__manager_a1d991a7356499d678a7b35e63ce6d630}} 
+std\+::vector$<$ \mbox{\hyperlink{structrmn_1_1Resource__manager_1_1AnimData}{rmn\+::\+Resource\+\_\+manager\+::\+Anim\+Data}} $>$ {\bfseries parse\+Anims\+JSONFile} (const std\+::string \&filename)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_a9ca53095b8044838691935898ef24d92}\label{classrmn_1_1Resource__manager_a9ca53095b8044838691935898ef24d92}} 
+void {\bfseries Load\+And\+Process\+Atlas} (const std\+::string \&atlas1path, const std\+::string \&atlas2path, const std\+::string \&anims\+File\+Path)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_ab591bc53035e16c2f1c45d73a3ac9668}\label{classrmn_1_1Resource__manager_ab591bc53035e16c2f1c45d73a3ac9668}} 
+void {\bfseries Debug\+Display\+Sprite} (int sprite\+IX)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_a0f5bf5725f9fd9fa1cddbfc7f18d04e7}\label{classrmn_1_1Resource__manager_a0f5bf5725f9fd9fa1cddbfc7f18d04e7}} 
+void {\bfseries Debug\+Display\+Anim} (std\+::string anim\+IX, int frame\+IX, float posX, float posY)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_a5e7fe862a08dc45c8c0ee3db55f37330}\label{classrmn_1_1Resource__manager_a5e7fe862a08dc45c8c0ee3db55f37330}} 
+void {\bfseries Get\+Both\+Atlases} (Texture2D \&\+\_\+primary\+Atlas, Texture2D \&\+\_\+secondary\+Atlas)
+\begin{DoxyCompactList}\small\item\em pobiera przez referencje atlasy animacji \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_ae5202def467a961f042c68cebc8e4903}\label{classrmn_1_1Resource__manager_ae5202def467a961f042c68cebc8e4903}} 
+std\+::unordered\+\_\+map$<$ std\+::string, \mbox{\hyperlink{structrmn_1_1Animation}{Animation}} $>$ {\bfseries Get\+Animation\+Map} ()
+\begin{DoxyCompactList}\small\item\em zwraca mape animacji \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_a09268f361d64a2d16ea28ad705d21ad6}\label{classrmn_1_1Resource__manager_a09268f361d64a2d16ea28ad705d21ad6}} 
+void {\bfseries Load\+And\+Process\+SCTs} (const std\+::string \&weaons\+\_\+file\+\_\+path, const std\+::string \&entities\+\_\+file\+\_\+path)
+\begin{DoxyCompactList}\small\item\em ladoje pliki broni i entities i tworzy ich template\textquotesingle{}y \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_a13f4f1f4bdb559c235530df18be12ea7}\label{classrmn_1_1Resource__manager_a13f4f1f4bdb559c235530df18be12ea7}} 
+static \mbox{\hyperlink{classrmn_1_1Resource__manager}{Resource\+\_\+manager}} $\ast$ {\bfseries Instance} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Resource__manager_a5d40ef19590c2d82b89c4c0a9c5d50b4}\label{classrmn_1_1Resource__manager_a5d40ef19590c2d82b89c4c0a9c5d50b4}} 
+static void {\bfseries Release} ()
+\end{DoxyCompactItemize}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/Resource\+\_\+manager.\+h\item 
+include/Resource\+\_\+manager.\+cpp\end{DoxyCompactItemize}

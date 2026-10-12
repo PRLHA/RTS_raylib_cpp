@@ -1,0 +1,14 @@
+Note 1
+	Mozna zmniejszyc zuzycie pamieci, jesli jednostki beda uzywac tylko wskaznika do broni w jakiejs klasie "manager broni"
+	
+	Mozna zmniejszyc zuzycie, jesli beam w broni bedzie tylko referencja do listy beamow i tak kopiuje sie przy ataku
+
+
+Note 2
+	update w Unit.cpp powinien uzywac switch
+	
+	ditto dla RightClickDetected w GUI.cpp
+
+
+Note 3
+	lepsza struktura danych i algorithm wyszukiwania dla SCT_manager

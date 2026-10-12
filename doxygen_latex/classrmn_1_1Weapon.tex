@@ -1,0 +1,53 @@
+\hypertarget{classrmn_1_1Weapon}{}\doxysection{rmn\+::Weapon Class Reference}
+\label{classrmn_1_1Weapon}\index{rmn::Weapon@{rmn::Weapon}}
+
+
+klasa zawierajaca dane o zasiegu ataku, czasie przeladowania, obrazeniach na strzal i rodzaju promienia  
+
+
+
+
+{\ttfamily \#include $<$Weapon.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_a287943274f98519376879364a341cfc1}\label{classrmn_1_1Weapon_a287943274f98519376879364a341cfc1}} 
+{\bfseries Weapon} (std\+::string \+\_\+name, float \+\_\+damage, float \+\_\+range, float \+\_\+rtime, \mbox{\hyperlink{classrmn_1_1Beam}{Beam}} $\ast$\+\_\+beam)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_a42b23551d62e7c24c93245485d24b57b}\label{classrmn_1_1Weapon_a42b23551d62e7c24c93245485d24b57b}} 
+\mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}} $\ast$ {\bfseries Clone} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_a62e1c21713bc0335a42f2004b52cac0d}\label{classrmn_1_1Weapon_a62e1c21713bc0335a42f2004b52cac0d}} 
+bool {\bfseries fire\+\_\+at\+\_\+target} (\mbox{\hyperlink{classrmn_1_1Vect2}{rmn\+::\+Vect2}} pos, std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ ptr)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_a5ea72008bae98f9b45fc572bb5bf0459}\label{classrmn_1_1Weapon_a5ea72008bae98f9b45fc572bb5bf0459}} 
+bool {\bfseries is\+\_\+target\+\_\+in\+\_\+range} (\mbox{\hyperlink{classrmn_1_1Vect2}{rmn\+::\+Vect2}} pos, std\+::weak\+\_\+ptr$<$ \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $>$ ptr)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_ad9c80fc2e8c78e4070b2ab87efd6e953}\label{classrmn_1_1Weapon_ad9c80fc2e8c78e4070b2ab87efd6e953}} 
+void {\bfseries assign\+\_\+owner} (\mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $\ast$\+\_\+owner)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_afc7a4ef8cd948952a64e093994690be6}\label{classrmn_1_1Weapon_afc7a4ef8cd948952a64e093994690be6}} 
+void {\bfseries assign\+\_\+beam} (\mbox{\hyperlink{classrmn_1_1Beam}{Beam}} $\ast$\+\_\+beam)
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_a509329a6ad43baf3b8dc07ff62fc93d5}\label{classrmn_1_1Weapon_a509329a6ad43baf3b8dc07ff62fc93d5}} 
+void {\bfseries print\+\_\+debug\+\_\+info} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_abbdd3c59573cc41bab020f15ac8baf49}\label{classrmn_1_1Weapon_abbdd3c59573cc41bab020f15ac8baf49}} 
+float {\bfseries get\+\_\+range\+\_\+sqr} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1Weapon_ac9008610ace583d0c0602b4df5651164}\label{classrmn_1_1Weapon_ac9008610ace583d0c0602b4df5651164}} 
+std\+::string {\bfseries name}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+klasa zawierajaca dane o zasiegu ataku, czasie przeladowania, obrazeniach na strzal i rodzaju promienia 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/Weapon.\+h\item 
+include/Weapon.\+cpp\end{DoxyCompactItemize}

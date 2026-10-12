@@ -1,0 +1,65 @@
+\hypertarget{classrmn_1_1SCT__manager}{}\doxysection{rmn\+::SCT\+\_\+manager Class Reference}
+\label{classrmn_1_1SCT__manager}\index{rmn::SCT\_manager@{rmn::SCT\_manager}}
+
+
+zawiera wzorce \mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}} , \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} i \mbox{\hyperlink{classrmn_1_1Beam}{Beam}}  
+
+
+
+
+{\ttfamily \#include $<$SCT\+\_\+manager.\+h$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a4bb2587b2be8746ae49ea9315d9815cb}\label{classrmn_1_1SCT__manager_a4bb2587b2be8746ae49ea9315d9815cb}} 
+bool {\bfseries get\+\_\+that\+\_\+entity} (std\+::string \+\_\+name, \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} $\ast$\&result\+\_\+return\+\_\+reference)
+\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a87e8edec322b589c771bc4041ff02593}\label{classrmn_1_1SCT__manager_a87e8edec322b589c771bc4041ff02593}} 
+bool {\bfseries get\+\_\+that\+\_\+weapon} (std\+::string \+\_\+name, \mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}} \&result\+\_\+return\+\_\+reference)
+\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a23d1fabe4dbaa64c91e434afacacc478}\label{classrmn_1_1SCT__manager_a23d1fabe4dbaa64c91e434afacacc478}} 
+std\+::string {\bfseries get\+\_\+unit\+\_\+names} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a3504bbfb7a0695c18c8a2c1fdaa551f0}\label{classrmn_1_1SCT__manager_a3504bbfb7a0695c18c8a2c1fdaa551f0}} 
+void {\bfseries forge\+\_\+weapon\+\_\+\+SCT} (std\+::string \+\_\+weapon\+\_\+name, float \+\_\+damage, float \+\_\+range, float \+\_\+rtime, int \+\_\+beam\+\_\+variant)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg tworzy template broni \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a3dec12d2fa3b487fda301c619c4b0a04}\label{classrmn_1_1SCT__manager_a3dec12d2fa3b487fda301c619c4b0a04}} 
+void {\bfseries forge\+\_\+unit\+\_\+\+SCT} (std\+::string \+\_\+unit\+\_\+name, int \+\_\+max\+\_\+hp, std\+::string \+\_\+anim\+\_\+name, std\+::string \+\_\+weapon\+\_\+wielded, float \+\_\+speed, std\+::string \+\_\+tech\+\_\+req, int \+\_\+price\+\_\+per)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg tworzy template jednostki \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_af1b0b2312361bee6db23436fdcf9d5f9}\label{classrmn_1_1SCT__manager_af1b0b2312361bee6db23436fdcf9d5f9}} 
+void {\bfseries forge\+\_\+building\+\_\+\+SCT} (std\+::string \+\_\+building\+\_\+name, int \+\_\+max\+\_\+hp, std\+::string \+\_\+anim\+\_\+name, std\+::string \+\_\+tech\+\_\+req, int \+\_\+price\+\_\+per)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg tworzy template budynku \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a863ca377286f3abdcba838a9c931f014}\label{classrmn_1_1SCT__manager_a863ca377286f3abdcba838a9c931f014}} 
+void {\bfseries forge\+\_\+rsrce\+\_\+mkr\+\_\+\+SCT} (std\+::string \+\_\+building\+\_\+name, int \+\_\+max\+\_\+hp, std\+::string \+\_\+anim\+\_\+name, std\+::string \+\_\+tech\+\_\+req, int \+\_\+price\+\_\+per)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg tworzy template budynku produkujacego zasoby \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a09829930c4fdfa4d7b5fadf1ea42a636}\label{classrmn_1_1SCT__manager_a09829930c4fdfa4d7b5fadf1ea42a636}} 
+void {\bfseries forge\+\_\+sply\+\_\+unit\+\_\+\+SCT} (std\+::string \+\_\+unit\+\_\+name, int \+\_\+max\+\_\+hp, std\+::string \+\_\+anim\+\_\+name, std\+::string \+\_\+weapon\+\_\+wielded, float \+\_\+speed, std\+::string \+\_\+tech\+\_\+req, int \+\_\+price\+\_\+per)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg tworzy template jednostki naprawczej \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_ae77b761091757d2d061955bc9b6a46cd}\label{classrmn_1_1SCT__manager_ae77b761091757d2d061955bc9b6a46cd}} 
+void {\bfseries forge\+\_\+fly\+\_\+unit\+\_\+\+SCT} (std\+::string \+\_\+unit\+\_\+name, int \+\_\+max\+\_\+hp, std\+::string \+\_\+anim\+\_\+name, std\+::string \+\_\+weapon\+\_\+wielded, float \+\_\+speed, std\+::string \+\_\+tech\+\_\+req, int \+\_\+price\+\_\+per)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg tworzy template jednostki latajacej \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_ae974ebaa844a9b7db67e1847c583ec4a}\label{classrmn_1_1SCT__manager_ae974ebaa844a9b7db67e1847c583ec4a}} 
+void {\bfseries forge\+\_\+deployable\+\_\+\+SCT} (std\+::string \+\_\+unit\+\_\+name, int \+\_\+max\+\_\+hp, std\+::string \+\_\+anim\+\_\+name, std\+::string \+\_\+weapon\+\_\+wielded, float \+\_\+speed, std\+::string \+\_\+tech\+\_\+req, int \+\_\+price\+\_\+per)
+\begin{DoxyCompactList}\small\item\em \textbackslash{}brieg tworzy template jednostki rozstawianej \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a32d5da71eb88cb741090d206eb0ba039}\label{classrmn_1_1SCT__manager_a32d5da71eb88cb741090d206eb0ba039}} 
+void {\bfseries get\+\_\+wave} (std\+::map$<$ std\+::string, int $>$ \&mp, int waveix)
+\end{DoxyCompactItemize}
+\doxysubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a2de7574a9f982343299cb61a32bfb434}\label{classrmn_1_1SCT__manager_a2de7574a9f982343299cb61a32bfb434}} 
+static \mbox{\hyperlink{classrmn_1_1SCT__manager}{SCT\+\_\+manager}} $\ast$ {\bfseries Instance} ()
+\item 
+\mbox{\Hypertarget{classrmn_1_1SCT__manager_a84f0720878696f94b3b29362ffef721c}\label{classrmn_1_1SCT__manager_a84f0720878696f94b3b29362ffef721c}} 
+static void {\bfseries Release} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+zawiera wzorce \mbox{\hyperlink{classrmn_1_1Weapon}{Weapon}} , \mbox{\hyperlink{classrmn_1_1Entity}{Entity}} i \mbox{\hyperlink{classrmn_1_1Beam}{Beam}} 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+include/SCT\+\_\+manager.\+h\item 
+include/SCT\+\_\+manager.\+cpp\end{DoxyCompactItemize}

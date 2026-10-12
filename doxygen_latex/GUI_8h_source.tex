@@ -1,0 +1,80 @@
+\hypertarget{GUI_8h_source}{}\doxysection{GUI.\+h}
+\label{GUI_8h_source}\index{include/GUI.h@{include/GUI.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{1 \textcolor{preprocessor}{\#pragma once}}
+\DoxyCodeLine{2 \textcolor{preprocessor}{\#include "{}raylib.h"{}}}
+\DoxyCodeLine{3 \textcolor{preprocessor}{\#include "{}Vect2.h"{}}}
+\DoxyCodeLine{4 \textcolor{preprocessor}{\#include "{}Entity\_manager.h"{}}}
+\DoxyCodeLine{5 \textcolor{preprocessor}{\#include "{}Entity.h"{}}}
+\DoxyCodeLine{6 \textcolor{preprocessor}{\#include "{}Order.h"{}}}
+\DoxyCodeLine{7 \textcolor{preprocessor}{\#include "{}Player.h"{}}}
+\DoxyCodeLine{8 \textcolor{preprocessor}{\#include "{}Game\_manager.h"{}}}
+\DoxyCodeLine{9 }
+\DoxyCodeLine{10 \textcolor{keyword}{namespace }rmn}
+\DoxyCodeLine{11 \{}
+\DoxyCodeLine{12 }
+\DoxyCodeLine{13 \textcolor{keyword}{class }\mbox{\hyperlink{classrmn_1_1GUI}{GUI}}}
+\DoxyCodeLine{14 \{}
+\DoxyCodeLine{15 \textcolor{keyword}{private}:}
+\DoxyCodeLine{16     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}* ms\_instance;}
+\DoxyCodeLine{17     \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{18     \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}\& operator=(\textcolor{keyword}{const} \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{19     \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}(\mbox{\hyperlink{classrmn_1_1GUI}{GUI}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{20     \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}\& operator=(\mbox{\hyperlink{classrmn_1_1GUI}{GUI}}\&\&) = \textcolor{keyword}{delete};}
+\DoxyCodeLine{21     \textcolor{keywordtype}{int} tileWidth = 16;}
+\DoxyCodeLine{22     }
+\DoxyCodeLine{23     Order::ORDER\_TYPE order\_type;}
+\DoxyCodeLine{24     Color ColorPicker000Value = \{ 255, 255, 0, 255 \};}
+\DoxyCodeLine{25     }
+\DoxyCodeLine{26     std::string prompt = \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{27 \textcolor{keyword}{public}:}
+\DoxyCodeLine{28     \textcolor{keyword}{static} \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}* Instance();}
+\DoxyCodeLine{29     \textcolor{keyword}{static} \textcolor{keywordtype}{void} Release();}
+\DoxyCodeLine{30     }
+\DoxyCodeLine{32     \textcolor{keywordtype}{void} \mbox{\hyperlink{classrmn_1_1GUI_a090bf8b551584722a63f58ce75578d76}{update\_gui}}();}
+\DoxyCodeLine{33     \textcolor{keywordtype}{void} Setup();}
+\DoxyCodeLine{34     std::string desired\_building\_type = \textcolor{stringliteral}{"{}"{}}; \textcolor{comment}{//replace string with Entity}}
+\DoxyCodeLine{35     \textcolor{keywordtype}{void} Request\_spawn\_desired\_bulding(Vector2 position);}
+\DoxyCodeLine{36     }
+\DoxyCodeLine{37     \textcolor{keywordtype}{void} Enter\_building\_mode(std::string building\_to\_construct);}
+\DoxyCodeLine{38     \textcolor{keywordtype}{void} Exit\_building\_mode(\textcolor{keywordtype}{bool} construct\_building = \textcolor{keyword}{false}, Vector2 position = Vector2\{0, 0\});}
+\DoxyCodeLine{39     }
+\DoxyCodeLine{41     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1GUI_af06d1177d40aa60c5628ab6891ac5b28}{startup\_gui}}(\textcolor{keywordtype}{int} \&R, \textcolor{keywordtype}{int} \&G, \textcolor{keywordtype}{int} \&B, \textcolor{keywordtype}{bool} \&DropdownBox012EditMode, \textcolor{keywordtype}{int} \&DropdownBox012Active);}
+\DoxyCodeLine{43     \textcolor{keywordtype}{bool} \mbox{\hyperlink{classrmn_1_1GUI_a3e948a31a6214fe4337856d9e18db81e}{eog\_gui}}(\textcolor{keywordtype}{bool} is\_victor);}
+\DoxyCodeLine{44     }
+\DoxyCodeLine{45     \textcolor{keywordtype}{void} Print\_prompt(std::string);}
+\DoxyCodeLine{46 }
+\DoxyCodeLine{47 \textcolor{keyword}{private}:}
+\DoxyCodeLine{48     \mbox{\hyperlink{classrmn_1_1GUI}{GUI}}();}
+\DoxyCodeLine{49     \mbox{\hyperlink{classrmn_1_1GUI}{\string~GUI}}();}
+\DoxyCodeLine{50     \textcolor{keyword}{protected}:}
+\DoxyCodeLine{51     \textcolor{keywordtype}{void} OnLeftClick(Vector2 position);}
+\DoxyCodeLine{52     \textcolor{keywordtype}{void} OnLeftDoubleClick(Vector2 position);}
+\DoxyCodeLine{53     \textcolor{keywordtype}{void} OnRightClick(Vector2 position);}
+\DoxyCodeLine{54     \textcolor{keywordtype}{void} OnRightDoubleClick(Vector2 position);}
+\DoxyCodeLine{55     \textcolor{keywordtype}{void} OnDrag(Vector2 start, Vector2 end);}
+\DoxyCodeLine{56     \textcolor{keywordtype}{void} OnDragCompleted(Vector2 start, Vector2 end);}
+\DoxyCodeLine{57     \textcolor{keywordtype}{double} LeftClickStart;}
+\DoxyCodeLine{58     \textcolor{keywordtype}{double} LeftDoubleClickStart;}
+\DoxyCodeLine{59     \textcolor{keywordtype}{double} RightClickStart;}
+\DoxyCodeLine{60     \textcolor{keywordtype}{double} RightDoubleClickStart;}
+\DoxyCodeLine{61     \textcolor{keywordtype}{bool} dragging;}
+\DoxyCodeLine{62     \textcolor{keywordtype}{bool} LeftClickDetected;}
+\DoxyCodeLine{63     \textcolor{keywordtype}{bool} RightClickDetected;}
+\DoxyCodeLine{64     Vector2 startDragPosition;}
+\DoxyCodeLine{65     }
+\DoxyCodeLine{66     \textcolor{keywordtype}{bool} DrawHUD();}
+\DoxyCodeLine{67     \textcolor{keywordtype}{void} Process\_building\_mode(Vector2 position);}
+\DoxyCodeLine{68     \textcolor{keywordtype}{bool} is\_in\_building\_mode = \textcolor{keyword}{false};}
+\DoxyCodeLine{69     std::string desired\_building\_anim;}
+\DoxyCodeLine{70     }
+\DoxyCodeLine{71     \textcolor{keyword}{const} \textcolor{keywordtype}{double} clickThreshold = 0.25; \textcolor{comment}{//wszystko w sekundach}}
+\DoxyCodeLine{72     \textcolor{keyword}{const} \textcolor{keywordtype}{double} doubleClickThreshold = 0.5;}
+\DoxyCodeLine{73     \textcolor{keyword}{const} \textcolor{keywordtype}{float} dragThreshold = 5.0f;}
+\DoxyCodeLine{74 \};}
+\DoxyCodeLine{75 }
+\DoxyCodeLine{76 \}}
+\DoxyCodeLine{77 }
+
+\end{DoxyCode}
