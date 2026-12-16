@@ -1,3 +1,4 @@
+PL (ENG below)
 Gra RTS w C++ inspirowana grą "Red Alert"
 
 Poziom trudnosci wyszedl nieco za wysoki, aby ulatwic testowanie nalezy:
@@ -7,6 +8,7 @@ wcisnac przycisk ~ (tylda) i wpisać w terminalu "more_funds", da to graczowi 10
 Gra wykorzystuje bibliotekę Nlohmann JSON i RayLib
 
 
+ENG
 RTS game in C++ inspired by "Red Alert"
 
 Dificulty came out a little bit too hard, to make testing easier you can:
